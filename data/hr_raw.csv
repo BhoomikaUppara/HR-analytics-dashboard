@@ -1,0 +1,1531 @@
+employee_id,age,gender,department,job_role,education,monthly_income,overtime,job_satisfaction,performance_rating,distance_from_home,total_working_years,years_at_company,attrition
+EMP-0001,51,Male,Research & Development,Lab Technician,Masters,98835.0,No,4.0,3,1,28,4,No
+EMP-0002,36,Male,Finance,Financial Analyst,Bachelors,54797.0,No,4.0,3,18,13,3,No
+EMP-0003,52,Male,IT,Software Engineer,High School,90263.0,No,1.0,3,9,26,9,Yes
+EMP-0004,42,Male,Human Resources,HR Executive,Bachelors,67186.0,No,4.0,3,21,19,4,No
+EMP-0005,49,Male,sales,Sales Manager,Bachelors,85533.0,No,4.0,3,20,24,3,No
+EMP-0006,42,Male,Sales,Sales Executive,Bachelors,65217.0,Yes,4.0,3,25,18,7,No
+EMP-0007,23,Female,Sales,Sales Executive,Masters,25462.0,No,1.0,3,9,0,0,Yes
+EMP-0008,30,Male,IT,Data Analyst,High School,46386.0,Yes,4.0,3,2,7,7,No
+EMP-0009,41,Male,Human Resources,HR Executive,Masters,68143.0,No,4.0,4,19,16,9,No
+EMP-0010,36,Male,IT,System Admin,Bachelors,63134.0,No,4.0,3,28,14,11,No
+EMP-0011,32,Male,Sales,Business Development,Bachelors,47784.0,No,1.0,3,16,10,10,No
+EMP-0012,22,Male,Finance,Finance Manager,Bachelors,23789.0,No,4.0,4,3,0,0,No
+EMP-0013,44,Female,IT,System Admin,Bachelors,79433.0,No,4.0,3,16,19,5,No
+EMP-0014,55,Female,Sales,Sales Manager,Masters,105145.0,No,3.0,3,21,31,1,No
+EMP-0015,50,Male,Sales,Sales Manager,High School,89900.0,Yes,3.0,4,13,26,4,No
+EMP-0016,50,Female,Sales,Sales Manager,Bachelors,92776.0,No,4.0,4,3,25,5,No
+EMP-0017,55,Male,research & development,Research Manager,Masters,99391.0,No,3.0,3,10,31,4,No
+EMP-0018,39,Male,Research & Development,Research Manager,Masters,69489.0,No,3.0,3,22,17,11,No
+EMP-0019,28,Female,Research & Development,Research Scientist,Bachelors,39844.0,No,3.0,4,18,4,1,No
+EMP-0020,46,Female,Research & Development,Research Scientist,Bachelors,84469.0,Yes,4.0,3,6,22,13,Yes
+EMP-0021,27,Female,Human Resources,Recruiter,Masters,32003.0,Yes,1.0,3,6,2,2,No
+EMP-0022,50,Female,Sales,Business Development,PhD,91181.0,No,3.0,3,18,25,3,No
+EMP-0023,27,Female,Research & Development,Research Manager,Masters,35158.0,No,3.0,2,6,3,3,No
+EMP-0024,23,Male,Research & Development,Research Manager,Bachelors,32921.0,No,4.0,4,6,0,0,No
+EMP-0025,21,Male,Research & Development,Research Scientist,PhD,34640.0,No,3.0,4,22,0,0,Yes
+EMP-0026,56,Male,IT,System Admin,High School,105614.0,Yes,4.0,4,28,30,8,No
+EMP-0027,45,Female,Sales,Sales Executive,High School,66994.0,No,4.0,4,13,19,0,No
+EMP-0028,57,Male,Research & Development,Research Manager,Masters,112443.0,Yes,1.0,3,14,35,9,No
+EMP-0029,21,Female,Human Resources,Recruiter,Bachelors,21269.0,No,3.0,2,21,0,0,No
+EMP-0030,35,Male,Sales,Business Development,High School,58057.0,Yes,1.0,4,7,12,5,No
+EMP-0031,57,Female,Human Resources,HR Executive,Bachelors,113799.0,No,2.0,3,13,35,5,Yes
+EMP-0032,33,Female,Sales,Sales Executive,Bachelors,48159.0,Yes,3.0,3,15,9,9,No
+EMP-0033,28,Male,Sales,Sales Manager,Masters,36716.0,No,4.0,4,12,3,3,No
+EMP-0034,25,Male,Finance,Finance Manager,Masters,34398.0,No,4.0,3,21,0,0,Yes
+EMP-0035,29,Male,Finance,Financial Analyst,Bachelors,45552.0,No,1.0,3,27,6,6,No
+EMP-0036,21,Male,IT,Data Analyst,Bachelors,26678.0,No,1.0,4,1,0,0,No
+EMP-0037,56,Female,Research & Development,Research Scientist,Masters,104415.0,No,3.0,4,28,31,6,No
+EMP-0038,55,Male,Sales,Sales Executive,Masters,103954.0,Yes,,2,25,31,13,No
+EMP-0039,22,Female,IT,Data Analyst,Bachelors,32502.0,No,2.0,4,3,0,0,No
+EMP-0040,43,Male,Research & Development,Research Manager,PhD,76676.0,No,4.0,3,18,18,5,No
+EMP-0041,29,Male,Sales,Sales Executive,Masters,33437.0,Yes,4.0,3,26,3,0,No
+EMP-0042,54,Male,Research & Development,Research Manager,High School,106316.0,Yes,3.0,4,22,31,2,No
+EMP-0043,34,Male,Sales,Business Development,High School,53030.0,No,4.0,4,8,9,1,No
+EMP-0044,24,Male,Finance,Financial Analyst,Bachelors,25819.0,No,3.0,3,2,0,0,No
+EMP-0045,50,Female,Sales,Sales Manager,Masters,99257.0,No,4.0,3,4,27,7,No
+EMP-0046,51,Male,Human Resources,HR Manager,Bachelors,,No,3.0,2,18,27,2,No
+EMP-0047,31,Female,Research & Development,Lab Technician,Bachelors,39874.0,Yes,1.0,3,28,7,7,No
+EMP-0048,55,Male,Research & Development,Research Scientist,High School,107561.0,Yes,4.0,1,28,33,7,No
+EMP-0049,28,Female,Research & Development,Research Scientist,Masters,31671.0,No,3.0,3,25,2,2,No
+EMP-0050,23,Male,Sales,Sales Manager,Bachelors,31011.0,Yes,4.0,2,26,0,0,No
+EMP-0051,34,Male,finance,Accountant,Masters,53169.0,No,3.0,3,13,9,7,No
+EMP-0052,33,Male,IT,Data Analyst,Masters,46480.0,No,1.0,2,15,9,5,No
+EMP-0053,52,Female,Finance,Finance Manager,High School,102801.0,Yes,1.0,4,2,29,4,No
+EMP-0054,54,Female,Finance,Finance Manager,Bachelors,98873.0,No,,3,10,28,8,No
+EMP-0055,39,Male,Human Resources,Recruiter,High School,71827.0,Yes,3.0,3,2,17,13,Yes
+EMP-0056,36,Male,Finance,Financial Analyst,Masters,53143.0,No,2.0,4,29,12,6,No
+EMP-0057,22,Male,Sales,Business Development,Bachelors,30386.0,Yes,3.0,4,21,0,0,No
+EMP-0058,37,Female,Sales,Sales Executive,High School,67176.0,No,3.0,3,12,14,0,No
+EMP-0059,54,Male,SALES ,Business Development,Bachelors,99660.0,No,4.0,2,5,31,10,No
+EMP-0060,36,Female,Research & Development,Research Manager,Bachelors,60068.0,No,3.0,3,12,10,1,No
+EMP-0061,22,Male,Research & Development,Research Manager,Masters,33572.0,No,4.0,3,23,0,0,No
+EMP-0062,22,Female,sales,Sales Executive,Masters,28021.0,Yes,3.0,4,1,0,0,No
+EMP-0063,46,Female,IT,Data Analyst,Masters,78870.0,No,3.0,3,28,21,8,No
+EMP-0064,33,Female,Research & Development,Research Scientist,Bachelors,53744.0,No,2.0,3,2,10,3,No
+EMP-0065,51,Male,Research & Development,Lab Technician,High School,90705.0,No,2.0,3,27,27,11,Yes
+EMP-0066,54,Female,Research & Development,Lab Technician,PhD,104989.0,Yes,1.0,4,16,28,9,No
+EMP-0067,23,Male,Sales,Business Development,High School,32043.0,No,3.0,4,27,0,0,No
+EMP-0068,28,Female,IT,Data Analyst,Masters,43819.0,Yes,2.0,2,22,5,5,No
+EMP-0069,43,Male,Sales,Sales Executive,Bachelors,72752.0,No,2.0,3,2,17,13,No
+EMP-0070,34,Female,finance,Accountant,High School,,Yes,4.0,2,16,9,8,Yes
+EMP-0071,47,Female,it,Data Analyst,Masters,88980.0,No,2.0,3,20,22,3,No
+EMP-0072,49,Male,Sales,Business Development,PhD,81298.0,Yes,2.0,4,26,23,9,Yes
+EMP-0073,21,Male,SALES ,Business Development,PhD,22023.0,No,2.0,3,16,0,0,No
+EMP-0074,37,Female,IT,Software Engineer,Bachelors,55882.0,No,4.0,4,6,14,9,No
+EMP-0075,50,Female,IT,System Admin,Bachelors,97166.0,Yes,1.0,3,13,27,8,No
+EMP-0076,33,Male,IT,Data Analyst,Bachelors,46125.0,No,,4,12,11,10,Yes
+EMP-0077,41,Female,IT,Data Analyst,Masters,65459.0,Yes,3.0,4,23,15,6,No
+EMP-0078,39,Female,Sales,Sales Executive,Masters,72399.0,No,3.0,2,10,16,1,No
+EMP-0079,39,Male,Research & Development,Lab Technician,Bachelors,59224.0,No,3.0,3,5,14,8,No
+EMP-0080,45,Male,Sales,Sales Executive,PhD,76934.0,No,4.0,3,8,21,3,No
+EMP-0081,42,Male,IT,Data Analyst,Masters,77530.0,No,1.0,3,6,18,7,No
+EMP-0082,51,Female,Human Resources,HR Executive,Masters,104463.0,No,2.0,3,5,28,13,No
+EMP-0083,37,Female,Research & Development,Research Manager,Bachelors,52688.0,No,2.0,3,20,13,6,No
+EMP-0084,43,Female,sales,Sales Manager,Bachelors,65388.0,Yes,1.0,4,22,19,12,No
+EMP-0085,52,Male,Research & Development,Lab Technician,PhD,108471.0,No,2.0,3,6,30,14,No
+EMP-0086,30,Female,research & development,Research Scientist,Bachelors,34623.0,No,2.0,4,22,5,5,No
+EMP-0087,30,Male,IT,Software Engineer,Masters,31932.0,No,3.0,4,17,5,5,No
+EMP-0088,56,Male,Human Resources,HR Manager,PhD,109581.0,Yes,3.0,4,6,34,0,No
+EMP-0089,28,Female,Finance,Accountant,Masters,36291.0,No,3.0,3,17,6,4,No
+EMP-0090,40,Male,Research & Development,Lab Technician,Bachelors,71635.0,No,4.0,3,5,16,1,No
+EMP-0091,52,Female,Sales,Business Development,High School,93272.0,Yes,2.0,3,23,26,1,Yes
+EMP-0092,34,Male,IT,Software Engineer,High School,60921.0,No,,3,17,10,10,No
+EMP-0093,48,Male,IT,Data Analyst,Bachelors,86043.0,No,3.0,3,29,26,0,No
+EMP-0094,44,Male,Research & Development,Research Manager,Bachelors,71662.0,No,1.0,4,17,19,4,No
+EMP-0095,35,Female,IT,System Admin,Bachelors,59692.0,No,1.0,3,29,11,1,No
+EMP-0096,42,Male,Research & Development,Lab Technician,Bachelors,60637.0,No,3.0,3,13,16,3,No
+EMP-0097,50,Female,Research & Development,Research Scientist,Bachelors,91862.0,Yes,4.0,4,22,26,2,No
+EMP-0098,24,Male,Research & Development,Lab Technician,Bachelors,34582.0,No,4.0,2,7,1,1,No
+EMP-0099,33,Male,Sales,Business Development,High School,54223.0,Yes,1.0,3,22,9,1,No
+EMP-0100,43,Male,sales,Sales Manager,High School,75474.0,No,4.0,4,21,21,12,No
+EMP-0101,28,Female,Sales,Sales Executive,Masters,27447.0,No,4.0,3,6,3,3,Yes
+EMP-0102,38,Female,Human Resources,Recruiter,Bachelors,56058.0,No,,3,29,13,1,No
+EMP-0103,32,Female,RESEARCH & DEVELOPMENT ,Lab Technician,Bachelors,54116.0,No,,3,14,10,10,Yes
+EMP-0104,51,Female,Research & Development,Research Scientist,Masters,97841.0,Yes,3.0,4,16,28,13,No
+EMP-0105,34,Female,Finance,Finance Manager,Masters,52648.0,No,2.0,3,3,12,7,No
+EMP-0106,54,Male,Sales,Sales Executive,Bachelors,105625.0,No,3.0,3,9,30,7,No
+EMP-0107,38,Male,Research & Development,Research Manager,Masters,65373.0,Yes,3.0,3,15,16,12,No
+EMP-0108,54,Female,IT,Data Analyst,PhD,106454.0,No,3.0,3,21,32,13,No
+EMP-0109,31,Female,Sales,Sales Executive,Masters,39939.0,No,3.0,3,18,8,8,No
+EMP-0110,32,Female,Sales,Business Development,Bachelors,42975.0,No,4.0,3,28,8,4,No
+EMP-0111,35,Female,Research & Development,Research Scientist,Masters,55727.0,Yes,4.0,3,10,9,9,No
+EMP-0112,51,Male,Sales,Sales Executive,Bachelors,91884.0,No,4.0,3,10,25,6,No
+EMP-0113,49,Female,Finance,Financial Analyst,Bachelors,80192.0,Yes,4.0,3,23,24,3,No
+EMP-0114,46,Female,IT ,Software Engineer,PhD,89382.0,Yes,4.0,3,3,24,0,No
+EMP-0115,38,Female,Human Resources,Recruiter,Bachelors,63736.0,Yes,1.0,3,1,13,10,Yes
+EMP-0116,52,Female,IT,System Admin,Masters,98463.0,Yes,2.0,3,3,29,1,No
+EMP-0117,42,Male,IT,System Admin,Bachelors,69673.0,Yes,3.0,3,25,16,9,No
+EMP-0118,37,Male,Sales,Business Development,PhD,56856.0,No,4.0,4,5,15,9,No
+EMP-0119,43,Female,Finance,Financial Analyst,Bachelors,75458.0,No,3.0,4,7,20,3,No
+EMP-0120,44,Male,Research & Development,Research Scientist,High School,72190.0,Yes,4.0,3,3,21,0,No
+EMP-0121,28,Male,IT,Data Analyst,Bachelors,46531.0,Yes,1.0,3,4,6,6,Yes
+EMP-0122,26,Female,Finance,Accountant,Bachelors,26224.0,No,2.0,3,17,3,3,No
+EMP-0123,25,Female,Research & Development,Research Scientist,High School,28063.0,No,4.0,3,3,3,3,No
+EMP-0124,49,Male,Sales,Sales Executive,Masters,99545.0,Yes,2.0,3,23,27,8,No
+EMP-0125,48,Male,Sales,Sales Manager,Bachelors,89800.0,Yes,3.0,2,4,24,3,No
+EMP-0126,31,Male,Research & Development,Research Scientist,Masters,46597.0,Yes,2.0,4,2,6,6,No
+EMP-0127,21,Male,IT,Data Analyst,Bachelors,28382.0,Yes,2.0,2,14,0,0,No
+EMP-0128,39,Male,IT,System Admin,Bachelors,72729.0,Yes,4.0,3,5,16,1,Yes
+EMP-0129,29,Female,Sales,Business Development,PhD,33995.0,No,3.0,4,21,5,4,No
+EMP-0130,47,Male,Research & Development,Research Scientist,Bachelors,84843.0,Yes,3.0,3,2,23,13,No
+EMP-0131,54,Male,Research & Development,Lab Technician,Masters,101561.0,No,1.0,3,15,30,2,No
+EMP-0132,24,Male,Sales,Business Development,Masters,34360.0,Yes,4.0,4,11,0,0,No
+EMP-0133,56,Male,Sales,Sales Manager,Bachelors,95482.0,No,3.0,4,22,30,6,No
+EMP-0134,38,Male,Research & Development,Lab Technician,Masters,60905.0,No,3.0,4,10,12,10,No
+EMP-0135,35,Male,Finance,Accountant,Masters,60798.0,No,4.0,3,20,13,5,No
+EMP-0136,33,Male,Research & Development,Research Manager,Bachelors,57050.0,No,2.0,3,1,10,0,No
+EMP-0137,39,Male,Research & Development,Research Scientist,Masters,64183.0,No,4.0,4,19,14,11,Yes
+EMP-0138,26,Female,IT,Software Engineer,Bachelors,39157.0,No,3.0,3,14,4,4,No
+EMP-0139,32,Female,Research & Development,Research Manager,Bachelors,47172.0,No,3.0,4,25,9,1,No
+EMP-0140,57,Male,Finance,Finance Manager,PhD,109629.0,No,2.0,3,26,34,4,No
+EMP-0141,37,Female,finance,Financial Analyst,Masters,53710.0,No,4.0,3,23,13,8,No
+EMP-0142,43,Female,Sales,Business Development,Masters,72101.0,No,4.0,4,29,19,7,Yes
+EMP-0143,46,Female,Research & Development,Lab Technician,Masters,87648.0,No,2.0,3,22,24,1,No
+EMP-0144,49,Female,Research & Development,Lab Technician,Masters,82575.0,No,2.0,3,14,25,8,No
+EMP-0145,53,Female,Research & Development,Lab Technician,Masters,110360.0,Yes,4.0,3,1,30,4,No
+EMP-0146,47,Female,Sales,Business Development,Bachelors,84343.0,Yes,3.0,3,25,23,9,No
+EMP-0147,45,Male,Human Resources,HR Executive,Bachelors,71861.0,No,4.0,2,29,19,13,No
+EMP-0148,30,Male,Research & Development,Lab Technician,Bachelors,48542.0,Yes,3.0,3,9,6,5,No
+EMP-0149,43,Female,Sales,Sales Executive,Masters,75259.0,No,4.0,3,17,20,12,No
+EMP-0150,41,Male,Sales,Sales Executive,Bachelors,68729.0,Yes,3.0,4,14,19,2,No
+EMP-0151,41,Female,Finance,Finance Manager,High School,65960.0,No,2.0,3,13,16,12,No
+EMP-0152,33,Male,Sales,Sales Executive,Bachelors,58802.0,No,3.0,4,13,9,2,No
+EMP-0153,57,Male,Sales,Sales Executive,PhD,105768.0,No,4.0,3,6,34,9,No
+EMP-0154,53,Male,Research & Development,Research Manager,Masters,97190.0,No,2.0,3,7,28,7,No
+EMP-0155,44,Female,Finance,Financial Analyst,Bachelors,69718.0,No,3.0,2,2,19,10,No
+EMP-0156,31,Male,Sales,Sales Executive,Bachelors,36883.0,No,3.0,4,26,5,5,No
+EMP-0157,37,Male,Human Resources,Recruiter,Bachelors,50647.0,No,3.0,4,8,12,9,No
+EMP-0158,24,Female,IT,Software Engineer,Bachelors,31512.0,Yes,4.0,4,24,1,1,No
+EMP-0159,45,Female,Sales,Sales Executive,Bachelors,83470.0,No,4.0,3,6,22,11,No
+EMP-0160,50,Male,IT,Data Analyst,Masters,95065.0,No,1.0,3,25,26,1,Yes
+EMP-0161,29,Female,Research & Development,Research Scientist,PhD,44339.0,No,4.0,4,3,5,5,No
+EMP-0162,41,Male,Human Resources,Recruiter,Bachelors,68290.0,No,4.0,4,18,17,11,No
+EMP-0163,40,Male,Human Resources,HR Executive,High School,60627.0,No,4.0,4,18,15,11,No
+EMP-0164,39,Female,Research & Development,Lab Technician,Bachelors,56219.0,Yes,3.0,3,22,14,1,No
+EMP-0165,39,Female,Sales,Sales Manager,Bachelors,53488.0,Yes,4.0,4,23,13,12,Yes
+EMP-0166,32,Male,IT,System Admin,Bachelors,51142.0,No,1.0,3,6,8,4,No
+EMP-0167,57,Female,Research & Development,Lab Technician,Bachelors,105979.0,No,2.0,3,11,35,5,No
+EMP-0168,37,Male,Sales,Sales Executive,Bachelors,62586.0,No,4.0,2,3,11,11,No
+EMP-0169,57,Female,Sales,Sales Manager,Masters,119163.0,No,2.0,3,16,35,1,No
+EMP-0170,48,Female,Human Resources,Recruiter,Masters,92230.0,No,,4,5,23,14,No
+EMP-0171,55,Female,Human Resources,HR Manager,Masters,104114.0,No,4.0,4,24,29,4,No
+EMP-0172,38,Female,Sales,Sales Manager,Bachelors,48730.0,No,4.0,4,22,12,6,No
+EMP-0173,34,Female,Research & Development,Lab Technician,Masters,59719.0,Yes,2.0,3,2,11,9,Yes
+EMP-0174,55,Male,Sales,Business Development,PhD,,Yes,4.0,3,15,30,9,No
+EMP-0175,27,Male,Human Resources,HR Manager,Bachelors,27385.0,Yes,3.0,3,16,2,2,No
+EMP-0176,33,Male,Sales,Sales Manager,Bachelors,47200.0,Yes,3.0,3,7,7,7,No
+EMP-0177,38,Female,IT,Software Engineer,Bachelors,61466.0,Yes,4.0,4,16,13,6,No
+EMP-0178,57,Male,Research & Development,Research Manager,High School,110347.0,Yes,3.0,3,24,31,7,Yes
+EMP-0179,33,Male,Finance,Financial Analyst,Bachelors,59041.0,No,2.0,3,4,10,10,No
+EMP-0180,56,Female,Sales,Business Development,Bachelors,98665.0,No,2.0,3,28,30,11,Yes
+EMP-0181,51,Female,Research & Development,Lab Technician,Bachelors,94695.0,No,3.0,4,16,26,8,No
+EMP-0182,22,Female,Sales,Sales Manager,Bachelors,23383.0,Yes,,3,17,0,0,Yes
+EMP-0183,36,Male,Finance,Financial Analyst,Bachelors,54458.0,No,4.0,3,2,10,4,No
+EMP-0184,29,Male,IT,Software Engineer,PhD,41546.0,No,4.0,4,16,3,3,No
+EMP-0185,29,Female,Sales,Sales Executive,Bachelors,40367.0,Yes,3.0,3,4,3,3,No
+EMP-0186,31,Male,Human Resources,HR Executive,Masters,41580.0,No,4.0,4,7,7,7,No
+EMP-0187,42,Male,IT,System Admin,High School,73568.0,Yes,2.0,3,18,17,9,No
+EMP-0188,53,Female,Research & Development,Research Manager,High School,89629.0,No,1.0,3,6,28,3,No
+EMP-0189,56,Male,Research & Development,Research Scientist,Bachelors,111145.0,No,4.0,4,18,32,12,No
+EMP-0190,43,Female,Sales,Business Development,Bachelors,67663.0,No,1.0,3,28,17,8,No
+EMP-0191,54,Male,Sales,Sales Manager,High School,101370.0,No,2.0,3,7,31,4,No
+EMP-0192,29,Female,Finance,Financial Analyst,Bachelors,42873.0,No,3.0,3,2,3,3,No
+EMP-0193,44,Male,Finance,Financial Analyst,Bachelors,77092.0,No,3.0,3,19,18,1,No
+EMP-0194,28,Male,Human Resources,HR Executive,Masters,29688.0,No,4.0,3,9,4,4,No
+EMP-0195,27,Female,Research & Development,Research Manager,Bachelors,29938.0,Yes,2.0,2,29,2,2,No
+EMP-0196,56,Female,Research & Development,Research Scientist,Masters,102743.0,Yes,1.0,4,4,30,7,No
+EMP-0197,38,Female,IT,System Admin,Bachelors,64910.0,No,2.0,4,14,13,13,Yes
+EMP-0198,23,Female,finance,Financial Analyst,Masters,34525.0,No,3.0,3,5,1,1,No
+EMP-0199,48,Male,Finance,Accountant,Bachelors,81769.0,No,3.0,3,25,23,7,No
+EMP-0200,26,Female,IT,System Admin,Masters,38763.0,Yes,3.0,3,7,3,3,No
+EMP-0201,41,Female,Human Resources,Recruiter,PhD,77968.0,No,4.0,3,8,18,2,No
+EMP-0202,48,Female,Sales,Sales Manager,Masters,76416.0,Yes,4.0,3,15,22,14,Yes
+EMP-0203,21,Female,Sales,Sales Executive,High School,28391.0,No,2.0,3,27,0,0,No
+EMP-0204,56,Female,Finance,Accountant,Masters,108044.0,No,3.0,3,19,30,3,No
+EMP-0205,41,Male,human resources,HR Executive,High School,62749.0,No,3.0,3,27,17,4,No
+EMP-0206,55,Female,Sales,Sales Manager,PhD,113132.0,Yes,4.0,3,11,32,5,No
+EMP-0207,33,Female,Sales,Sales Executive,Bachelors,44412.0,No,4.0,4,20,7,0,Yes
+EMP-0208,30,Female,Human Resources,HR Manager,Bachelors,47630.0,No,2.0,4,23,6,3,No
+EMP-0209,30,Male,Sales,Sales Manager,High School,43439.0,No,4.0,3,4,4,4,No
+EMP-0210,33,Male,Sales,Sales Manager,Bachelors,51736.0,No,3.0,4,18,8,8,No
+EMP-0211,57,Male,Research & Development,Research Manager,Masters,104042.0,No,1.0,3,14,32,9,No
+EMP-0212,44,Female,IT,Software Engineer,Masters,73495.0,No,1.0,4,26,19,12,Yes
+EMP-0213,22,Female,Human Resources,HR Executive,Masters,25445.0,No,3.0,3,6,0,0,No
+EMP-0214,42,Male,Sales,Sales Manager,Masters,76286.0,Yes,3.0,4,25,20,6,Yes
+EMP-0215,37,Male,IT,Data Analyst,Masters,64741.0,No,1.0,3,16,13,12,No
+EMP-0216,56,Female,Sales,Sales Executive,Bachelors,110190.0,No,3.0,3,18,32,4,No
+EMP-0217,34,Female,research & development,Lab Technician,High School,46613.0,Yes,2.0,3,1,9,9,No
+EMP-0218,30,Female,IT,Software Engineer,High School,40646.0,Yes,3.0,3,8,8,8,No
+EMP-0219,55,Male,Human Resources,Recruiter,Bachelors,105202.0,No,2.0,3,1,30,0,No
+EMP-0220,45,Female,IT,Data Analyst,Bachelors,77031.0,Yes,2.0,3,1,23,10,No
+EMP-0221,23,Female,Human Resources,HR Executive,High School,32056.0,No,3.0,4,19,0,0,No
+EMP-0222,37,Male,research & development,Lab Technician,Bachelors,56243.0,Yes,2.0,3,21,14,7,No
+EMP-0223,32,Male,Sales,Sales Executive,Bachelors,47359.0,No,3.0,3,29,9,9,No
+EMP-0224,44,Male,Research & Development,Research Scientist,Masters,75555.0,No,2.0,3,28,18,6,No
+EMP-0225,49,Female,Sales,Sales Manager,Bachelors,90759.0,No,3.0,4,25,24,10,No
+EMP-0226,45,Male,Sales,Business Development,Bachelors,75511.0,No,2.0,4,27,21,13,Yes
+EMP-0227,56,Male,Finance,Accountant,Bachelors,94760.0,No,3.0,4,10,30,12,No
+EMP-0228,46,Female,Research & Development,Research Scientist,Bachelors,91217.0,No,4.0,3,18,23,14,No
+EMP-0229,21,Female,Finance,Accountant,High School,20604.0,Yes,1.0,3,12,0,0,No
+EMP-0230,40,Male,Human Resources,Recruiter,Bachelors,57127.0,Yes,3.0,3,28,14,7,No
+EMP-0231,48,Female,IT,System Admin,High School,80377.0,Yes,1.0,3,17,23,14,Yes
+EMP-0232,36,Male,Research & Development,Lab Technician,Bachelors,60262.0,No,,3,1,13,4,No
+EMP-0233,37,Female,Research & Development,Research Manager,Bachelors,59360.0,Yes,2.0,3,8,11,9,No
+EMP-0234,48,Female,RESEARCH & DEVELOPMENT ,Lab Technician,Bachelors,83626.0,Yes,3.0,3,10,25,8,No
+EMP-0235,32,Male,Sales,Sales Manager,Masters,47974.0,No,3.0,3,26,10,10,No
+EMP-0236,47,Male,IT,System Admin,Bachelors,79611.0,No,4.0,3,10,24,11,No
+EMP-0237,50,Male,Research & Development,Lab Technician,Bachelors,84296.0,No,3.0,4,18,25,9,No
+EMP-0238,54,Female,Sales,Business Development,Bachelors,103437.0,Yes,3.0,2,29,30,4,No
+EMP-0239,57,Male,Human Resources,HR Manager,Masters,105351.0,Yes,3.0,4,9,34,0,Yes
+EMP-0240,26,Female,Sales,Business Development,Bachelors,26895.0,No,4.0,3,25,2,2,No
+EMP-0241,27,Female,Finance,Finance Manager,Masters,35642.0,Yes,4.0,2,2,5,5,No
+EMP-0242,52,Male,Finance,Financial Analyst,Masters,87771.0,No,2.0,3,3,26,11,No
+EMP-0243,52,Female,Finance,Accountant,Bachelors,95329.0,No,4.0,4,2,26,4,No
+EMP-0244,45,Female,Research & Development,Lab Technician,Bachelors,86535.0,No,3.0,3,6,21,5,No
+EMP-0245,53,Male,Sales,Business Development,Bachelors,101197.0,Yes,4.0,4,23,27,3,No
+EMP-0246,27,Female,Finance,Accountant,High School,37501.0,No,4.0,3,12,4,4,No
+EMP-0247,32,Female,Research & Development,Lab Technician,High School,51152.0,No,2.0,2,22,8,8,No
+EMP-0248,36,Male,Finance,Financial Analyst,Bachelors,50692.0,No,4.0,3,19,11,7,No
+EMP-0249,36,Male,Finance,Financial Analyst,Bachelors,63649.0,No,2.0,2,28,13,2,No
+EMP-0250,56,Female,IT,Software Engineer,Bachelors,107228.0,Yes,2.0,4,15,33,4,No
+EMP-0251,33,Female,Research & Development,Research Manager,Masters,45975.0,Yes,2.0,3,19,10,1,Yes
+EMP-0252,27,Female,Research & Development,Lab Technician,Bachelors,31143.0,No,4.0,3,12,2,2,No
+EMP-0253,56,Female,IT,Data Analyst,Masters,118389.0,No,2.0,4,18,34,1,Yes
+EMP-0254,29,Male,Research & Development,Lab Technician,PhD,31651.0,No,1.0,4,16,3,3,Yes
+EMP-0255,52,Female,Sales,Sales Manager,PhD,100068.0,No,4.0,3,2,28,6,Yes
+EMP-0256,31,Female,Research & Development,Lab Technician,Masters,50611.0,No,2.0,4,11,9,9,No
+EMP-0257,28,Female,Finance,Finance Manager,Bachelors,36067.0,No,1.0,3,12,4,4,No
+EMP-0258,53,Female,IT,System Admin,High School,103427.0,No,2.0,4,5,27,9,No
+EMP-0259,43,Male,Research & Development,Lab Technician,Bachelors,65349.0,Yes,3.0,3,27,18,13,No
+EMP-0260,45,Female,Sales,Sales Executive,Bachelors,,No,3.0,3,27,22,10,No
+EMP-0261,28,Male,HUMAN RESOURCES ,Recruiter,Masters,34448.0,Yes,1.0,3,24,5,5,No
+EMP-0262,42,Male,Finance,Accountant,PhD,73542.0,No,4.0,3,6,17,5,Yes
+EMP-0263,24,Male,Sales,Business Development,Bachelors,38568.0,No,4.0,3,25,2,2,No
+EMP-0264,23,Male,research & development,Lab Technician,Bachelors,23863.0,No,2.0,3,11,1,1,Yes
+EMP-0265,49,Male,IT,System Admin,Bachelors,89808.0,Yes,2.0,3,21,25,0,No
+EMP-0266,49,Female,IT,Data Analyst,High School,80362.0,No,3.0,4,10,24,6,No
+EMP-0267,54,Male,it,System Admin,Bachelors,103951.0,Yes,3.0,1,4,32,7,No
+EMP-0268,54,Male,IT,Data Analyst,Bachelors,107038.0,No,1.0,3,9,29,8,No
+EMP-0269,48,Male,Research & Development,Lab Technician,Masters,,Yes,2.0,3,12,22,7,Yes
+EMP-0270,33,Female,Research & Development,Lab Technician,Bachelors,46121.0,No,4.0,4,10,10,4,No
+EMP-0271,35,Male,IT,Data Analyst,Masters,52180.0,No,2.0,3,27,12,2,No
+EMP-0272,43,Female,IT,Software Engineer,Masters,69662.0,No,3.0,3,14,20,9,No
+EMP-0273,46,Male,IT,Data Analyst,Masters,,No,4.0,3,5,21,10,No
+EMP-0274,24,Male,Finance,Accountant,Bachelors,,Yes,3.0,3,1,0,0,No
+EMP-0275,46,Female,Research & Development,Research Scientist,Masters,81283.0,Yes,2.0,2,5,22,14,No
+EMP-0276,29,Female,Research & Development,Lab Technician,Masters,42083.0,No,3.0,3,16,6,5,No
+EMP-0277,25,Female,IT,Software Engineer,Bachelors,22025.0,No,1.0,2,5,1,1,No
+EMP-0278,52,Male,Human Resources,Recruiter,Bachelors,103772.0,Yes,4.0,3,5,29,4,No
+EMP-0279,40,Female,IT,Data Analyst,Masters,69927.0,No,3.0,3,29,16,12,No
+EMP-0280,31,Female,IT,Software Engineer,High School,39055.0,No,4.0,3,18,7,2,No
+EMP-0281,35,Female,FINANCE ,Financial Analyst,Bachelors,,Yes,4.0,3,29,9,5,Yes
+EMP-0282,52,Female,Research & Development,Lab Technician,Bachelors,91709.0,Yes,4.0,4,6,28,2,Yes
+EMP-0283,48,Female,Research & Development,Lab Technician,Masters,88404.0,Yes,4.0,4,21,23,9,No
+EMP-0284,42,Male,Sales,Sales Executive,Masters,68362.0,No,3.0,3,18,18,11,No
+EMP-0285,37,Female,Research & Development,Research Manager,Bachelors,65312.0,No,3.0,3,28,14,5,No
+EMP-0286,46,Male,Sales,Business Development,Bachelors,84810.0,No,3.0,3,10,22,3,No
+EMP-0287,27,Female,Research & Development,Research Scientist,PhD,40599.0,No,3.0,2,15,5,5,No
+EMP-0288,46,Female,Research & Development,Lab Technician,Masters,86156.0,Yes,4.0,3,24,23,1,Yes
+EMP-0289,45,Male,Research & Development,Research Scientist,Masters,77388.0,No,2.0,3,22,23,7,No
+EMP-0290,30,Male,Human Resources,HR Executive,Bachelors,44534.0,No,4.0,4,11,7,3,No
+EMP-0291,39,Male,Sales,Sales Executive,Bachelors,56836.0,Yes,4.0,4,26,14,8,No
+EMP-0292,31,Male,Sales,Sales Manager,Bachelors,45900.0,No,4.0,3,28,6,6,No
+EMP-0293,33,Female,IT,Software Engineer,Masters,46918.0,No,,3,27,8,8,No
+EMP-0294,28,Male,research & development,Lab Technician,Bachelors,33587.0,No,2.0,4,19,6,1,No
+EMP-0295,24,Female,Sales,Sales Executive,Bachelors,23532.0,No,1.0,4,25,0,0,No
+EMP-0296,51,Female,Research & Development,Research Manager,High School,90098.0,Yes,1.0,4,13,28,4,No
+EMP-0297,48,Female,IT,Software Engineer,Bachelors,84978.0,Yes,2.0,3,27,23,2,No
+EMP-0298,31,Male,Sales,Sales Executive,Masters,46321.0,No,3.0,3,27,8,8,No
+EMP-0299,21,Male,Human Resources,Recruiter,High School,31001.0,Yes,4.0,3,20,0,0,No
+EMP-0300,44,Male,Sales,Sales Manager,Masters,79059.0,No,4.0,3,3,18,4,No
+EMP-0301,51,Female,Sales,Sales Manager,Masters,94046.0,No,3.0,1,16,29,1,No
+EMP-0302,46,Male,Research & Development,Research Scientist,Bachelors,84960.0,No,1.0,2,7,23,10,Yes
+EMP-0303,25,Male,Research & Development,Research Manager,Masters,31342.0,No,2.0,4,12,0,0,Yes
+EMP-0304,40,Female,Human Resources,HR Manager,PhD,61184.0,No,1.0,4,29,14,13,No
+EMP-0305,31,Male,it,Software Engineer,PhD,49513.0,No,3.0,3,15,9,9,No
+EMP-0306,53,Female,Finance,Finance Manager,Bachelors,104270.0,No,3.0,4,8,28,8,No
+EMP-0307,47,Male,Research & Development,Lab Technician,Bachelors,84783.0,Yes,1.0,3,23,24,6,No
+EMP-0308,54,Male,Research & Development,Lab Technician,Bachelors,98035.0,Yes,2.0,4,17,30,1,No
+EMP-0309,35,Male,IT,System Admin,Masters,58204.0,No,2.0,3,1,11,8,No
+EMP-0310,52,Male,SALES ,Business Development,Masters,96665.0,Yes,3.0,2,29,30,13,No
+EMP-0311,41,Male,Research & Development,Research Manager,Masters,76508.0,Yes,3.0,3,21,18,3,No
+EMP-0312,25,Female,Sales,Business Development,Bachelors,27271.0,Yes,3.0,3,8,2,2,No
+EMP-0313,26,Male,Sales,Sales Executive,Bachelors,40391.0,No,3.0,3,14,4,4,No
+EMP-0314,42,Male,Finance,Finance Manager,Bachelors,66610.0,No,4.0,2,10,19,14,No
+EMP-0315,38,Male,IT,Data Analyst,Bachelors,58329.0,Yes,2.0,4,27,13,12,No
+EMP-0316,34,Male,IT,Data Analyst,Masters,50418.0,No,3.0,3,19,12,1,No
+EMP-0317,30,Male,Research & Development,Research Scientist,Bachelors,41551.0,No,4.0,3,8,5,5,No
+EMP-0318,33,Male,Sales,Sales Manager,Bachelors,46688.0,Yes,3.0,3,19,10,10,No
+EMP-0319,51,Male,Sales,Sales Manager,Bachelors,100384.0,No,4.0,3,4,29,9,No
+EMP-0320,50,Female,Sales,Business Development,Bachelors,95597.0,No,3.0,3,10,27,11,Yes
+EMP-0321,23,Female,Research & Development,Lab Technician,Bachelors,35626.0,No,3.0,4,23,1,1,No
+EMP-0322,50,Male,IT,Software Engineer,High School,95148.0,No,1.0,3,3,27,4,No
+EMP-0323,26,Female,Human Resources,Recruiter,Bachelors,24322.0,Yes,3.0,3,4,1,1,No
+EMP-0324,49,Male,Sales,Business Development,High School,86371.0,No,2.0,4,16,24,9,No
+EMP-0325,28,Female,Finance,Accountant,Bachelors,37993.0,Yes,2.0,2,24,5,0,No
+EMP-0326,53,Male,IT ,System Admin,Masters,104023.0,No,3.0,3,4,31,6,No
+EMP-0327,37,Male,Research & Development,Research Manager,Bachelors,63646.0,No,3.0,4,25,13,9,No
+EMP-0328,31,Female,Human Resources,HR Executive,Masters,43113.0,No,1.0,1,20,6,0,No
+EMP-0329,33,Male,research & development,Research Manager,Masters,47426.0,Yes,3.0,3,29,8,8,No
+EMP-0330,31,Female,Sales,Sales Executive,Bachelors,51556.0,No,3.0,4,20,7,7,No
+EMP-0331,51,Male,Research & Development,Research Scientist,PhD,90829.0,No,,3,13,28,7,No
+EMP-0332,48,Male,IT,Data Analyst,High School,88824.0,No,3.0,3,21,26,2,No
+EMP-0333,26,Male,Sales,Sales Manager,Masters,38729.0,No,4.0,4,17,3,3,No
+EMP-0334,36,Male,Sales,Business Development,PhD,49524.0,No,3.0,3,23,10,9,No
+EMP-0335,24,Female,Sales,Business Development,Masters,20847.0,No,3.0,2,25,0,0,No
+EMP-0336,55,Male,Sales,Sales Executive,Bachelors,95828.0,No,,4,16,29,6,No
+EMP-0337,46,Female,IT,System Admin,Bachelors,84746.0,No,3.0,4,28,21,9,Yes
+EMP-0338,32,Female,IT,Software Engineer,Bachelors,44466.0,No,4.0,3,25,7,0,No
+EMP-0339,31,Male,Research & Development,Research Scientist,Masters,44459.0,No,3.0,3,17,5,5,No
+EMP-0340,57,Male,Sales,Business Development,Masters,108652.0,Yes,1.0,4,6,31,5,No
+EMP-0341,45,Female,Research & Development,Research Scientist,Bachelors,82957.0,No,3.0,4,3,22,6,No
+EMP-0342,38,Female,Research & Development,Lab Technician,Bachelors,,No,4.0,3,20,12,5,No
+EMP-0343,39,Male,Sales,Business Development,Masters,69390.0,Yes,1.0,1,24,16,3,No
+EMP-0344,43,Female,Research & Development,Lab Technician,Bachelors,68231.0,No,4.0,3,4,20,0,No
+EMP-0345,38,Female,Research & Development,Research Manager,Masters,56052.0,No,4.0,4,8,15,10,Yes
+EMP-0346,46,Female,Human Resources,HR Executive,Masters,79754.0,No,1.0,4,20,21,8,No
+EMP-0347,26,Male,Human Resources,Recruiter,High School,36721.0,No,4.0,4,9,1,1,Yes
+EMP-0348,24,Female,Sales,Sales Manager,Masters,30076.0,Yes,3.0,4,22,0,0,No
+EMP-0349,49,Female,Research & Development,Research Scientist,Bachelors,93824.0,Yes,4.0,3,1,24,6,No
+EMP-0350,54,Female,human resources,Recruiter,Bachelors,,No,3.0,3,13,28,1,No
+EMP-0351,37,Female,Research & Development,Research Manager,PhD,54995.0,Yes,3.0,4,26,12,0,No
+EMP-0352,36,Male,IT,System Admin,Masters,62015.0,Yes,3.0,4,2,14,7,No
+EMP-0353,22,Male,Human Resources,HR Manager,Bachelors,32150.0,No,4.0,3,23,0,0,No
+EMP-0354,54,Female,Sales,Sales Manager,Bachelors,97682.0,No,1.0,2,10,28,6,No
+EMP-0355,28,Female,Sales,Business Development,Bachelors,30040.0,No,3.0,4,23,3,3,No
+EMP-0356,33,Female,human resources,HR Executive,Bachelors,53424.0,No,2.0,3,19,8,8,No
+EMP-0357,28,Male,Sales,Sales Executive,Bachelors,43379.0,Yes,2.0,3,17,5,5,No
+EMP-0358,50,Male,Human Resources,HR Manager,Bachelors,88919.0,Yes,2.0,3,24,26,14,No
+EMP-0359,52,Female,Finance,Accountant,High School,97921.0,No,3.0,3,13,26,14,No
+EMP-0360,56,Female,Research & Development,Lab Technician,Bachelors,105965.0,No,2.0,3,29,32,7,No
+EMP-0361,50,Male,research & development,Research Manager,Bachelors,90425.0,Yes,1.0,4,26,26,2,No
+EMP-0362,21,Female,Human Resources,HR Manager,PhD,29457.0,No,1.0,3,14,0,0,Yes
+EMP-0363,37,Female,Research & Development,Lab Technician,Masters,61221.0,Yes,1.0,3,27,12,1,No
+EMP-0364,40,Male,Research & Development,Research Manager,Bachelors,,No,3.0,3,11,14,6,No
+EMP-0365,44,Male,Finance,Accountant,High School,74486.0,Yes,4.0,4,10,20,7,Yes
+EMP-0366,42,Male,Research & Development,Lab Technician,Bachelors,70326.0,Yes,1.0,4,7,17,0,Yes
+EMP-0367,49,Male,FINANCE ,Financial Analyst,Bachelors,96519.0,Yes,4.0,4,10,27,11,Yes
+EMP-0368,42,Male,Finance,Finance Manager,Bachelors,73377.0,No,4.0,4,24,16,9,No
+EMP-0369,29,Female,Sales,Sales Executive,Masters,37779.0,No,3.0,3,1,3,3,No
+EMP-0370,57,Male,Sales,Sales Manager,Masters,99951.0,No,3.0,2,14,32,14,No
+EMP-0371,30,Male,Sales,Business Development,Masters,47216.0,No,4.0,3,3,8,8,No
+EMP-0372,56,Male,Sales,Sales Manager,Bachelors,111027.0,No,1.0,3,13,34,14,No
+EMP-0373,57,Male,Sales,Business Development,Masters,112243.0,Yes,3.0,4,2,32,10,No
+EMP-0374,48,Male,IT,Software Engineer,Masters,95042.0,No,3.0,3,17,25,3,No
+EMP-0375,48,Male,Sales,Sales Executive,Bachelors,77377.0,No,3.0,4,21,22,13,No
+EMP-0376,41,Female,Research & Development,Research Scientist,Bachelors,68724.0,No,4.0,3,3,15,11,No
+EMP-0377,44,Male,IT,Software Engineer,Bachelors,76895.0,Yes,1.0,3,26,20,13,Yes
+EMP-0378,22,Female,SALES ,Sales Manager,Bachelors,28103.0,No,3.0,3,15,0,0,No
+EMP-0379,28,Female,IT,Data Analyst,Masters,42308.0,Yes,3.0,3,8,4,2,No
+EMP-0380,47,Male,Research & Development,Research Scientist,Bachelors,81173.0,No,3.0,3,6,23,5,Yes
+EMP-0381,42,Male,Sales,Sales Executive,Bachelors,78545.0,Yes,2.0,3,26,20,0,Yes
+EMP-0382,57,Female,IT,Software Engineer,Bachelors,102131.0,No,3.0,3,9,31,5,Yes
+EMP-0383,47,Female,Human Resources,HR Manager,Bachelors,83975.0,No,4.0,3,25,23,1,No
+EMP-0384,49,Female,IT,Software Engineer,Masters,94105.0,No,3.0,1,11,27,8,No
+EMP-0385,23,Male,IT,Software Engineer,Bachelors,22859.0,No,4.0,3,22,0,0,No
+EMP-0386,33,Female,IT,Software Engineer,Masters,53172.0,No,3.0,3,2,9,6,No
+EMP-0387,30,Male,Research & Development,Research Manager,Bachelors,44929.0,No,1.0,1,9,4,4,No
+EMP-0388,56,Male,Sales,Sales Executive,Bachelors,110113.0,No,1.0,3,18,32,0,No
+EMP-0389,29,Female,IT,System Admin,Bachelors,35409.0,No,1.0,3,19,4,4,Yes
+EMP-0390,47,Male,IT,System Admin,Masters,84997.0,No,3.0,3,22,23,6,No
+EMP-0391,54,Male,Finance,Accountant,High School,92893.0,Yes,2.0,3,18,28,4,No
+EMP-0392,21,Female,Research & Development,Research Manager,Bachelors,20721.0,No,4.0,3,5,0,0,No
+EMP-0393,52,Female,Research & Development,Research Scientist,Bachelors,94969.0,No,4.0,3,18,26,3,No
+EMP-0394,45,Male,IT,Data Analyst,Bachelors,77856.0,No,1.0,3,12,23,14,Yes
+EMP-0395,49,Female,Research & Development,Lab Technician,PhD,93146.0,No,2.0,4,4,26,11,No
+EMP-0396,27,Male,Finance,Financial Analyst,Bachelors,39684.0,No,2.0,3,15,1,1,No
+EMP-0397,23,Female,IT,Data Analyst,Bachelors,30554.0,Yes,3.0,3,11,0,0,No
+EMP-0398,40,Female,Research & Development,Research Manager,Bachelors,65611.0,Yes,1.0,4,27,15,6,No
+EMP-0399,40,Female,IT,Software Engineer,Masters,70505.0,Yes,1.0,3,19,16,5,No
+EMP-0400,50,Female,IT,Software Engineer,Bachelors,101673.0,No,4.0,3,5,28,4,No
+EMP-0401,55,Male,Sales,Sales Executive,Masters,,No,4.0,3,6,33,3,No
+EMP-0402,55,Female,Finance,Financial Analyst,Masters,105444.0,No,2.0,3,13,30,14,No
+EMP-0403,47,Male,research & development,Lab Technician,Bachelors,85745.0,No,3.0,4,23,22,6,No
+EMP-0404,46,Male,IT,Software Engineer,Bachelors,74794.0,Yes,3.0,3,10,22,11,No
+EMP-0405,34,Female,Research & Development,Lab Technician,Bachelors,56677.0,No,4.0,3,24,10,4,No
+EMP-0406,37,Female,Finance,Accountant,Masters,,No,3.0,3,25,11,4,No
+EMP-0407,38,Female,Research & Development,Research Scientist,High School,66538.0,No,1.0,3,14,15,14,No
+EMP-0408,49,Female,Sales,Sales Executive,Bachelors,97871.0,No,4.0,3,4,25,0,Yes
+EMP-0409,40,Female,Finance,Accountant,Masters,62313.0,No,3.0,3,20,15,1,No
+EMP-0410,47,Male,Sales,Sales Executive,Bachelors,85191.0,No,2.0,4,23,23,4,No
+EMP-0411,38,Female,Research & Development,Research Scientist,Bachelors,58513.0,No,3.0,4,12,16,12,No
+EMP-0412,24,Male,Finance,Accountant,Bachelors,27787.0,Yes,3.0,3,15,1,1,No
+EMP-0413,21,Male,Finance,Financial Analyst,Bachelors,29728.0,Yes,2.0,4,26,0,0,No
+EMP-0414,21,Male,Research & Development,Research Scientist,Bachelors,25678.0,No,2.0,3,10,0,0,No
+EMP-0415,46,Male,Human Resources,HR Executive,Bachelors,89291.0,No,,3,11,24,1,No
+EMP-0416,40,Female,Research & Development,Lab Technician,Masters,68939.0,No,1.0,4,9,17,13,No
+EMP-0417,43,Female,Research & Development,Lab Technician,Bachelors,64614.0,No,4.0,4,11,17,13,No
+EMP-0418,30,Male,Research & Development,Lab Technician,Masters,47031.0,No,2.0,4,2,5,3,No
+EMP-0419,31,Male,Human Resources,HR Executive,Masters,47070.0,Yes,1.0,3,13,5,3,No
+EMP-0420,25,Female,IT,System Admin,High School,25638.0,No,3.0,3,27,1,1,No
+EMP-0421,21,Male,IT,System Admin,Masters,28711.0,No,4.0,4,22,0,0,Yes
+EMP-0422,37,Female,IT,Data Analyst,High School,59516.0,Yes,4.0,3,26,13,2,No
+EMP-0423,42,Male,Sales,Business Development,PhD,73762.0,No,3.0,3,26,17,12,No
+EMP-0424,54,Female,Research & Development,Lab Technician,Masters,102815.0,No,2.0,3,8,30,11,No
+EMP-0425,49,Male,Sales,Sales Executive,Bachelors,77277.0,No,4.0,4,29,23,6,No
+EMP-0426,24,Male,Research & Development,Research Manager,Bachelors,28549.0,No,3.0,3,21,0,0,No
+EMP-0427,25,Male,Research & Development,Research Scientist,Bachelors,31632.0,No,2.0,3,21,0,0,No
+EMP-0428,31,Female,Finance,Finance Manager,Bachelors,37852.0,No,4.0,3,8,6,4,Yes
+EMP-0429,41,Female,Research & Development,Research Scientist,Bachelors,72419.0,No,1.0,3,1,16,3,No
+EMP-0430,55,Female,Sales,Business Development,Bachelors,105406.0,No,4.0,4,6,29,10,No
+EMP-0431,32,Male,Sales,Sales Executive,Masters,51398.0,No,4.0,2,26,7,1,No
+EMP-0432,46,Male,IT,Software Engineer,Bachelors,,No,3.0,3,13,24,1,No
+EMP-0433,39,Male,Human Resources,Recruiter,Masters,65118.0,Yes,4.0,3,9,14,4,No
+EMP-0434,27,Male,Sales,Sales Executive,Masters,37280.0,Yes,4.0,3,28,3,3,No
+EMP-0435,27,Male,Sales,Sales Executive,Bachelors,36314.0,No,2.0,3,6,3,3,No
+EMP-0436,46,Male,IT,Software Engineer,Masters,83244.0,No,3.0,3,15,22,9,No
+EMP-0437,25,Female,Sales,Business Development,Bachelors,28653.0,No,1.0,3,23,0,0,Yes
+EMP-0438,41,Female,IT,System Admin,High School,67363.0,Yes,3.0,3,16,17,12,No
+EMP-0439,34,Female,IT,Software Engineer,Masters,45279.0,No,4.0,4,4,8,6,No
+EMP-0440,24,Male,Sales,Sales Executive,Bachelors,33225.0,No,3.0,4,28,0,0,Yes
+EMP-0441,43,Female,Sales,Business Development,Bachelors,74551.0,Yes,2.0,3,26,18,9,No
+EMP-0442,40,Male,Finance,Finance Manager,Masters,69062.0,Yes,3.0,2,17,18,9,No
+EMP-0443,35,Male,research & development,Research Scientist,PhD,57950.0,No,4.0,4,9,10,9,No
+EMP-0444,49,Female,Research & Development,Research Scientist,Masters,82277.0,No,1.0,3,12,24,5,No
+EMP-0445,28,Male,IT,Software Engineer,Masters,27481.0,Yes,3.0,2,22,2,2,No
+EMP-0446,39,Male,Finance,Financial Analyst,High School,65347.0,No,2.0,4,19,13,11,No
+EMP-0447,48,Male,Finance,Finance Manager,Bachelors,88136.0,No,3.0,3,20,24,2,No
+EMP-0448,47,Male,IT,Data Analyst,Masters,84608.0,No,1.0,3,26,23,4,No
+EMP-0449,24,Male,Research & Development,Research Manager,Bachelors,31686.0,No,3.0,3,12,0,0,No
+EMP-0450,35,Female,Sales,Business Development,Bachelors,65645.0,No,2.0,3,22,12,0,No
+EMP-0451,55,Female,IT,System Admin,Bachelors,105673.0,Yes,2.0,4,6,32,11,Yes
+EMP-0452,57,Male,Research & Development,Research Manager,Masters,105974.0,No,4.0,3,12,33,0,No
+EMP-0453,21,Male,Research & Development,Research Manager,Bachelors,28041.0,No,1.0,2,9,0,0,No
+EMP-0454,23,Female,Finance,Finance Manager,Masters,19205.0,No,3.0,4,20,0,0,No
+EMP-0455,44,Female,Sales,Business Development,Bachelors,66447.0,No,1.0,4,5,18,4,No
+EMP-0456,47,Female,Research & Development,Lab Technician,High School,86486.0,Yes,3.0,3,21,22,13,No
+EMP-0457,56,Male,sales,Sales Executive,Bachelors,114518.0,No,3.0,3,3,34,4,No
+EMP-0458,54,Female,Research & Development,Research Scientist,Bachelors,,No,2.0,2,2,29,0,No
+EMP-0459,49,Female,Sales,Sales Manager,Masters,91065.0,No,1.0,4,8,25,8,No
+EMP-0460,44,Male,Sales,Sales Manager,High School,76997.0,No,3.0,2,10,20,0,Yes
+EMP-0461,44,Male,Sales,Sales Manager,Bachelors,79373.0,Yes,3.0,2,15,19,4,No
+EMP-0462,24,Female,Human Resources,HR Manager,Bachelors,26165.0,No,4.0,3,9,0,0,No
+EMP-0463,23,Male,IT,System Admin,Bachelors,26767.0,No,3.0,3,10,0,0,No
+EMP-0464,54,Female,Human Resources,HR Executive,High School,104871.0,No,3.0,1,11,31,13,No
+EMP-0465,43,Female,Finance,Finance Manager,High School,66422.0,Yes,2.0,3,29,19,14,No
+EMP-0466,43,Male,Research & Development,Research Scientist,PhD,,No,2.0,3,9,19,3,Yes
+EMP-0467,25,Male,Research & Development,Research Scientist,Masters,29770.0,No,2.0,3,14,2,2,No
+EMP-0468,51,Female,IT,Data Analyst,Bachelors,95910.0,Yes,2.0,2,5,27,7,No
+EMP-0469,26,Male,Sales,Business Development,Bachelors,28629.0,No,2.0,3,27,2,2,No
+EMP-0470,57,Male,Finance,Financial Analyst,Bachelors,105235.0,No,3.0,3,9,32,10,No
+EMP-0471,30,Male,Sales,Business Development,Bachelors,44960.0,Yes,3.0,4,4,8,8,No
+EMP-0472,27,Male,finance,Accountant,Masters,41027.0,No,4.0,3,2,4,2,No
+EMP-0473,41,Male,Sales,Sales Manager,Masters,74996.0,No,2.0,3,19,16,3,No
+EMP-0474,40,Male,Finance,Financial Analyst,Bachelors,82469.0,No,3.0,2,1,18,1,No
+EMP-0475,23,Male,Research & Development,Research Scientist,Masters,31435.0,No,4.0,2,21,0,0,No
+EMP-0476,42,Female,Finance,Accountant,Bachelors,75716.0,No,3.0,3,1,18,12,No
+EMP-0477,24,Male,Sales,Sales Executive,Bachelors,21667.0,Yes,2.0,3,12,0,0,Yes
+EMP-0478,48,Female,Research & Development,Lab Technician,High School,82716.0,No,2.0,4,11,24,7,No
+EMP-0479,32,Male,Finance,Finance Manager,Bachelors,49740.0,No,1.0,3,1,6,0,No
+EMP-0480,56,Female,Research & Development,Lab Technician,Masters,109725.0,No,2.0,3,14,31,13,No
+EMP-0481,25,Male,Human Resources,Recruiter,Bachelors,35733.0,No,4.0,2,27,3,3,No
+EMP-0482,33,Female,IT,Data Analyst,High School,53582.0,Yes,1.0,4,11,8,8,Yes
+EMP-0483,43,Male,Research & Development,Lab Technician,PhD,82554.0,No,2.0,3,29,20,0,No
+EMP-0484,50,Female,Human Resources,HR Executive,Masters,81909.0,No,4.0,4,7,25,3,No
+EMP-0485,57,Male,Human Resources,Recruiter,Masters,114132.0,Yes,4.0,3,2,33,9,Yes
+EMP-0486,45,Male,Finance,Financial Analyst,Masters,81439.0,No,3.0,4,15,21,11,No
+EMP-0487,47,Female,Sales,Sales Manager,Bachelors,83635.0,No,3.0,4,8,21,9,No
+EMP-0488,34,Female,research & development,Research Scientist,Masters,,No,3.0,4,22,8,8,No
+EMP-0489,56,Male,Finance,Accountant,Masters,98763.0,No,2.0,3,20,30,5,No
+EMP-0490,36,Female,Finance,Finance Manager,Masters,68190.0,No,3.0,3,25,14,8,No
+EMP-0491,42,Female,Research & Development,Lab Technician,Masters,68657.0,No,3.0,3,15,16,0,No
+EMP-0492,41,Male,Human Resources,Recruiter,Bachelors,77056.0,Yes,4.0,4,26,19,6,No
+EMP-0493,41,Female,Sales,Sales Manager,Masters,60709.0,No,1.0,3,8,15,9,No
+EMP-0494,28,Male,Sales,Business Development,Bachelors,40500.0,Yes,3.0,3,29,6,6,No
+EMP-0495,36,Female,Research & Development,Research Scientist,Bachelors,53386.0,Yes,2.0,3,10,11,4,Yes
+EMP-0496,51,Male,Research & Development,Lab Technician,Bachelors,90355.0,Yes,3.0,3,19,26,11,No
+EMP-0497,30,Female,Human Resources,Recruiter,Masters,45473.0,Yes,1.0,3,3,6,6,No
+EMP-0498,52,Male,SALES ,Sales Executive,Bachelors,106999.0,Yes,2.0,3,20,30,7,No
+EMP-0499,54,Male,Finance,Accountant,Bachelors,102651.0,No,4.0,3,14,31,13,No
+EMP-0500,29,Female,Finance,Finance Manager,Bachelors,46837.0,No,3.0,2,9,5,5,No
+EMP-0501,37,Female,IT,Data Analyst,PhD,62901.0,Yes,3.0,4,9,12,3,No
+EMP-0502,31,Male,Research & Development,Lab Technician,Bachelors,47750.0,Yes,2.0,4,21,9,3,Yes
+EMP-0503,52,Male,Research & Development,Research Scientist,Masters,95895.0,No,2.0,4,28,26,5,No
+EMP-0504,30,Female,IT,Data Analyst,Masters,39073.0,No,3.0,3,25,7,5,No
+EMP-0505,42,Female,it,Data Analyst,Bachelors,66838.0,No,4.0,4,6,17,8,No
+EMP-0506,37,Female,Sales,Sales Manager,Bachelors,67182.0,No,4.0,3,8,13,11,No
+EMP-0507,24,Female,Finance,Accountant,Masters,37460.0,No,3.0,3,11,2,2,No
+EMP-0508,45,Female,IT,System Admin,Masters,78839.0,No,3.0,3,8,22,7,No
+EMP-0509,41,Female,Finance,Financial Analyst,Masters,79909.0,Yes,4.0,3,12,19,4,No
+EMP-0510,57,Male,IT,Software Engineer,Bachelors,108585.0,No,3.0,3,10,31,1,No
+EMP-0511,21,Female,Human Resources,HR Executive,Masters,29000.0,No,3.0,4,23,0,0,No
+EMP-0512,45,Female,Research & Development,Research Manager,Bachelors,87355.0,No,2.0,2,4,23,5,No
+EMP-0513,56,Female,Finance,Financial Analyst,Bachelors,103056.0,No,4.0,3,16,31,8,No
+EMP-0514,37,Female,IT,Data Analyst,Masters,62398.0,No,3.0,3,20,13,12,No
+EMP-0515,44,Male,Sales,Business Development,Bachelors,76065.0,Yes,4.0,3,6,19,2,No
+EMP-0516,22,Male,Sales,Business Development,Masters,20365.0,Yes,4.0,3,9,0,0,Yes
+EMP-0517,35,Male,Research & Development,Research Scientist,Bachelors,62228.0,No,2.0,3,23,11,0,No
+EMP-0518,52,Male,IT,Software Engineer,Masters,102530.0,No,4.0,4,5,27,12,No
+EMP-0519,26,Female,Finance,Finance Manager,Bachelors,21559.0,No,4.0,3,21,0,0,No
+EMP-0520,21,Male,Sales,Sales Manager,Bachelors,30511.0,No,2.0,3,24,0,0,No
+EMP-0521,43,Female,Human Resources,HR Executive,Masters,83889.0,Yes,2.0,3,6,21,4,No
+EMP-0522,37,Female,RESEARCH & DEVELOPMENT ,Research Scientist,High School,57320.0,Yes,1.0,4,17,13,2,No
+EMP-0523,54,Male,Finance,Financial Analyst,Bachelors,102258.0,Yes,3.0,4,17,31,8,No
+EMP-0524,49,Male,IT,Software Engineer,PhD,84613.0,No,3.0,3,25,25,7,Yes
+EMP-0525,29,Female,IT,Data Analyst,Bachelors,28842.0,Yes,3.0,3,24,3,2,No
+EMP-0526,33,Male,Research & Development,Lab Technician,PhD,57032.0,Yes,2.0,3,22,8,8,Yes
+EMP-0527,26,Male,Research & Development,Lab Technician,Bachelors,28555.0,No,4.0,4,13,3,3,No
+EMP-0528,26,Female,Sales,Business Development,Bachelors,33991.0,Yes,2.0,4,17,4,4,No
+EMP-0529,40,Female,Sales,Business Development,Masters,65324.0,No,2.0,2,14,17,5,Yes
+EMP-0530,23,Female,IT,System Admin,Masters,34301.0,No,3.0,3,2,1,1,No
+EMP-0531,37,Female,IT,Data Analyst,Bachelors,66995.0,No,3.0,4,26,14,6,No
+EMP-0532,32,Female,Finance,Financial Analyst,Bachelors,59434.0,No,2.0,3,19,10,3,No
+EMP-0533,21,Male,Finance,Finance Manager,Masters,28896.0,No,2.0,3,26,0,0,No
+EMP-0534,37,Female,Research & Development,Research Scientist,Bachelors,61111.0,No,2.0,3,28,14,11,No
+EMP-0535,23,Female,IT,Data Analyst,Bachelors,24573.0,No,4.0,3,3,0,0,No
+EMP-0536,46,Female,Finance,Accountant,Bachelors,80746.0,No,4.0,4,2,24,1,Yes
+EMP-0537,35,Male,IT,Software Engineer,Bachelors,54792.0,Yes,3.0,3,28,9,4,No
+EMP-0538,56,Female,SALES ,Sales Manager,Bachelors,114865.0,Yes,4.0,3,2,33,7,No
+EMP-0539,52,Female,Research & Development,Lab Technician,Bachelors,93983.0,No,4.0,3,22,28,6,No
+EMP-0540,52,Male,sales,Sales Executive,Bachelors,90519.0,No,1.0,2,7,27,6,No
+EMP-0541,24,Female,Finance,Accountant,High School,33107.0,No,4.0,3,4,2,2,No
+EMP-0542,38,Female,Human Resources,Recruiter,High School,76838.0,No,4.0,3,17,16,2,No
+EMP-0543,39,Female,SALES ,Business Development,Masters,60715.0,Yes,2.0,3,6,14,4,No
+EMP-0544,55,Male,Human Resources,HR Manager,Bachelors,104064.0,No,2.0,3,7,29,12,No
+EMP-0545,34,Male,Human Resources,Recruiter,Masters,54739.0,No,1.0,4,20,9,0,No
+EMP-0546,53,Female,Research & Development,Research Manager,Masters,105678.0,Yes,1.0,3,6,30,6,No
+EMP-0547,34,Female,Sales,Business Development,High School,56686.0,No,4.0,3,9,9,8,No
+EMP-0548,54,Female,HUMAN RESOURCES ,Recruiter,Masters,104268.0,No,3.0,4,20,32,0,Yes
+EMP-0549,24,Male,Research & Development,Research Scientist,High School,19753.0,No,4.0,3,28,0,0,No
+EMP-0550,44,Male,IT,Data Analyst,Masters,73085.0,Yes,4.0,4,26,20,1,Yes
+EMP-0551,49,Male,Research & Development,Research Manager,PhD,91893.0,No,3.0,3,4,26,2,No
+EMP-0552,39,Male,IT,Software Engineer,Bachelors,63391.0,No,3.0,4,26,14,2,No
+EMP-0553,26,Male,Research & Development,Research Scientist,Masters,34176.0,No,1.0,4,28,4,4,No
+EMP-0554,53,Male,Research & Development,Research Scientist,Bachelors,105317.0,No,2.0,3,5,30,6,No
+EMP-0555,39,Female,IT,System Admin,Bachelors,64779.0,Yes,3.0,4,19,17,5,No
+EMP-0556,21,Male,Research & Development,Research Manager,Masters,30794.0,No,1.0,4,10,0,0,No
+EMP-0557,25,Female,Sales,Sales Manager,Bachelors,32093.0,No,1.0,3,18,1,1,No
+EMP-0558,47,Male,Sales,Business Development,Bachelors,86086.0,Yes,4.0,3,15,21,9,Yes
+EMP-0559,36,Female,IT,System Admin,Bachelors,63507.0,No,3.0,3,25,12,10,No
+EMP-0560,26,Male,Human Resources,HR Executive,Masters,32878.0,No,2.0,4,29,1,1,Yes
+EMP-0561,33,Female,IT,Data Analyst,Bachelors,57236.0,No,3.0,3,1,10,8,No
+EMP-0562,55,Female,Sales,Business Development,Masters,105502.0,Yes,,3,5,30,0,No
+EMP-0563,39,Female,Sales,Business Development,High School,72427.0,No,2.0,2,5,15,10,No
+EMP-0564,32,Male,Sales,Sales Executive,Bachelors,45958.0,No,1.0,3,8,8,8,No
+EMP-0565,36,Male,Research & Development,Research Scientist,Masters,65655.0,No,4.0,3,22,12,1,No
+EMP-0566,30,Male,Human Resources,Recruiter,Bachelors,49750.0,No,2.0,3,22,8,8,No
+EMP-0567,45,Female,Research & Development,Lab Technician,Masters,72910.0,No,1.0,4,22,22,13,No
+EMP-0568,40,Female,Research & Development,Lab Technician,Bachelors,62858.0,Yes,3.0,3,20,15,3,No
+EMP-0569,51,Female,Finance,Accountant,High School,98050.0,No,4.0,2,15,26,2,No
+EMP-0570,24,Male,Research & Development,Research Scientist,Bachelors,30955.0,No,2.0,3,17,0,0,No
+EMP-0571,43,Male,Research & Development,Research Manager,Masters,73507.0,No,2.0,3,19,19,4,No
+EMP-0572,22,Female,IT,Software Engineer,Bachelors,21943.0,Yes,2.0,3,29,0,0,Yes
+EMP-0573,42,Male,Research & Development,Research Manager,Masters,64518.0,No,4.0,3,13,18,1,No
+EMP-0574,57,Male,Human Resources,HR Manager,Bachelors,110473.0,No,2.0,3,26,32,4,No
+EMP-0575,28,Male,IT ,Data Analyst,Bachelors,26027.0,No,3.0,3,28,2,2,No
+EMP-0576,27,Male,Finance,Finance Manager,Bachelors,39784.0,Yes,4.0,2,27,5,5,No
+EMP-0577,34,Female,Sales,Sales Executive,Masters,52046.0,Yes,1.0,3,22,11,6,No
+EMP-0578,23,Male,FINANCE ,Financial Analyst,Masters,32473.0,No,4.0,4,21,1,0,No
+EMP-0579,36,Male,Research & Development,Research Scientist,Masters,62558.0,Yes,4.0,3,10,11,6,No
+EMP-0580,39,Female,Sales,Sales Manager,High School,58664.0,No,4.0,4,17,15,3,No
+EMP-0581,38,Female,Research & Development,Research Manager,Bachelors,56859.0,Yes,2.0,4,5,15,7,No
+EMP-0582,36,Male,finance,Finance Manager,Bachelors,58343.0,No,3.0,3,18,11,11,No
+EMP-0583,28,Male,Research & Development,Research Manager,Masters,38340.0,No,4.0,3,17,3,3,No
+EMP-0584,53,Male,Research & Development,Lab Technician,Bachelors,98447.0,No,4.0,3,4,28,5,No
+EMP-0585,32,Male,Human Resources,HR Executive,Bachelors,51760.0,No,2.0,3,22,9,8,No
+EMP-0586,31,Female,Sales,Sales Executive,Bachelors,52485.0,No,4.0,3,7,8,4,No
+EMP-0587,25,Female,Sales,Sales Executive,Bachelors,29182.0,Yes,2.0,4,25,0,0,Yes
+EMP-0588,47,Female,sales,Sales Manager,Bachelors,78133.0,Yes,2.0,2,5,21,11,No
+EMP-0589,32,Male,Sales,Sales Manager,Masters,51507.0,No,3.0,4,8,10,3,No
+EMP-0590,37,Male,Sales,Sales Manager,Bachelors,65694.0,No,,2,8,14,7,No
+EMP-0591,26,Female,Sales,Sales Manager,Masters,39569.0,No,3.0,4,11,3,3,No
+EMP-0592,53,Male,Human Resources,HR Manager,Masters,108371.0,No,3.0,3,9,30,8,No
+EMP-0593,25,Female,Sales,Sales Executive,Bachelors,29957.0,No,4.0,3,19,0,0,No
+EMP-0594,48,Female,Research & Development,Lab Technician,Bachelors,83430.0,No,3.0,3,19,23,2,No
+EMP-0595,34,Female,Finance,Financial Analyst,High School,48199.0,Yes,3.0,3,9,10,7,No
+EMP-0596,25,Female,Research & Development,Research Scientist,Masters,26690.0,No,3.0,3,23,0,0,No
+EMP-0597,53,Female,Human Resources,HR Manager,Bachelors,106694.0,No,3.0,4,20,30,4,No
+EMP-0598,39,Female,Sales,Sales Executive,Bachelors,61203.0,No,3.0,2,17,13,1,No
+EMP-0599,42,Female,Sales,Sales Executive,Bachelors,74634.0,No,4.0,4,16,20,9,Yes
+EMP-0600,25,Male,Sales,Business Development,Bachelors,36922.0,No,3.0,3,7,2,2,No
+EMP-0601,22,Female,Sales,Business Development,Bachelors,19885.0,No,4.0,4,26,0,0,No
+EMP-0602,50,Female,Sales,Business Development,Bachelors,99372.0,No,1.0,3,22,27,11,No
+EMP-0603,24,Male,sales,Business Development,Masters,22196.0,Yes,2.0,3,3,0,0,Yes
+EMP-0604,53,Female,Sales,Sales Manager,Masters,101976.0,Yes,3.0,4,21,28,0,No
+EMP-0605,33,Male,Sales,Business Development,Bachelors,48822.0,No,1.0,3,19,9,9,No
+EMP-0606,40,Female,Research & Development,Research Scientist,Bachelors,77683.0,No,2.0,3,8,18,7,No
+EMP-0607,27,Male,Sales,Sales Manager,Masters,24976.0,No,3.0,2,5,1,1,No
+EMP-0608,35,Male,Research & Development,Research Manager,High School,51276.0,Yes,1.0,3,26,10,2,No
+EMP-0609,43,Male,research & development,Research Scientist,Masters,62572.0,Yes,2.0,3,26,17,6,No
+EMP-0610,34,Female,IT,Data Analyst,Bachelors,49464.0,No,3.0,3,6,12,0,Yes
+EMP-0611,43,Male,Sales,Sales Manager,Masters,67829.0,No,3.0,3,2,19,0,Yes
+EMP-0612,39,Female,IT,System Admin,Bachelors,62912.0,No,4.0,3,24,13,13,No
+EMP-0613,49,Female,Human Resources,HR Manager,Bachelors,85752.0,No,3.0,3,25,26,11,No
+EMP-0614,40,Female,Sales,Sales Executive,Masters,57391.0,Yes,3.0,3,19,15,8,No
+EMP-0615,49,Female,IT,Data Analyst,Bachelors,83364.0,No,4.0,3,13,23,14,No
+EMP-0616,44,Female,FINANCE ,Accountant,Bachelors,76789.0,No,4.0,4,6,19,11,No
+EMP-0617,38,Female,Sales,Sales Manager,Bachelors,58195.0,Yes,2.0,4,6,15,7,Yes
+EMP-0618,30,Female,Sales,Business Development,Masters,37938.0,No,1.0,2,2,6,6,No
+EMP-0619,28,Male,IT,Software Engineer,Bachelors,37617.0,Yes,3.0,4,26,4,4,Yes
+EMP-0620,46,Female,IT,Data Analyst,Masters,83718.0,Yes,3.0,3,24,23,2,Yes
+EMP-0621,49,Female,SALES ,Sales Manager,Bachelors,86383.0,Yes,4.0,4,5,24,5,Yes
+EMP-0622,30,Male,Sales,Sales Manager,Bachelors,33110.0,Yes,4.0,3,11,4,4,No
+EMP-0623,37,Female,Research & Development,Research Scientist,Masters,64456.0,No,3.0,3,11,14,2,No
+EMP-0624,22,Male,Research & Development,Research Scientist,High School,31248.0,No,4.0,3,24,0,0,No
+EMP-0625,26,Male,Human Resources,HR Executive,Bachelors,38886.0,No,3.0,3,14,1,1,Yes
+EMP-0626,25,Female,Research & Development,Research Manager,High School,,No,1.0,1,13,1,1,Yes
+EMP-0627,48,Female,Research & Development,Research Manager,Bachelors,94113.0,Yes,4.0,3,8,25,0,No
+EMP-0628,25,Male,IT,Software Engineer,Masters,32420.0,Yes,2.0,2,15,1,1,No
+EMP-0629,38,Female,Sales,Sales Manager,Bachelors,66136.0,No,4.0,3,12,13,0,No
+EMP-0630,46,Male,Sales,Business Development,Bachelors,89045.0,No,4.0,2,3,22,12,No
+EMP-0631,40,Male,IT,Software Engineer,Bachelors,69709.0,No,3.0,3,21,17,0,No
+EMP-0632,47,Female,Finance,Financial Analyst,Bachelors,78995.0,No,3.0,2,23,22,9,No
+EMP-0633,32,Male,Research & Development,Research Manager,Bachelors,61453.0,No,3.0,3,5,10,10,No
+EMP-0634,27,Female,Research & Development,Lab Technician,PhD,42957.0,No,3.0,3,6,4,4,No
+EMP-0635,23,Female,Sales,Sales Manager,Masters,21966.0,No,3.0,4,2,0,0,No
+EMP-0636,30,Male,Research & Development,Lab Technician,Bachelors,45522.0,Yes,3.0,4,8,7,7,No
+EMP-0637,54,Male,Research & Development,Lab Technician,High School,94869.0,No,4.0,3,5,29,6,No
+EMP-0638,45,Female,Sales,Business Development,Masters,82242.0,Yes,3.0,3,22,22,11,No
+EMP-0639,55,Female,sales,Business Development,Bachelors,110403.0,No,2.0,2,17,33,5,Yes
+EMP-0640,36,Female,Research & Development,Research Manager,Bachelors,60779.0,Yes,3.0,4,26,14,1,No
+EMP-0641,22,Male,Sales,Sales Executive,Masters,27814.0,No,4.0,3,2,0,0,No
+EMP-0642,44,Female,Research & Development,Research Manager,Bachelors,73220.0,Yes,3.0,2,11,20,10,No
+EMP-0643,30,Male,Sales,Sales Manager,Bachelors,31119.0,No,3.0,3,4,5,5,No
+EMP-0644,42,Male,Research & Development,Research Manager,PhD,65227.0,No,4.0,2,11,17,1,No
+EMP-0645,46,Male,Sales,Sales Manager,Masters,77705.0,No,3.0,3,9,22,10,Yes
+EMP-0646,47,Female,Finance,Accountant,Bachelors,85597.0,No,3.0,3,6,25,6,No
+EMP-0647,49,Male,human resources,HR Manager,Bachelors,93061.0,No,4.0,3,24,27,0,No
+EMP-0648,40,Female,Human Resources,HR Manager,Bachelors,60990.0,No,2.0,3,2,17,12,No
+EMP-0649,47,Male,IT,Data Analyst,Masters,77830.0,No,4.0,2,26,21,1,No
+EMP-0650,40,Female,Research & Development,Research Scientist,Bachelors,67587.0,No,1.0,3,15,14,11,No
+EMP-0651,39,Female,Sales,Business Development,High School,64509.0,No,1.0,2,5,13,7,No
+EMP-0652,40,Male,Research & Development,Research Manager,Masters,67535.0,No,4.0,4,28,17,5,No
+EMP-0653,55,Female,Human Resources,HR Executive,Bachelors,,No,2.0,3,12,29,14,No
+EMP-0654,22,Male,IT,Data Analyst,High School,30334.0,No,4.0,3,13,0,0,No
+EMP-0655,50,Male,Research & Development,Research Manager,Bachelors,100495.0,No,4.0,3,17,27,1,No
+EMP-0656,54,Male,Sales,Sales Executive,Bachelors,104031.0,No,4.0,3,4,30,6,No
+EMP-0657,42,Male,RESEARCH & DEVELOPMENT ,Research Manager,Bachelors,72875.0,No,4.0,3,10,19,3,No
+EMP-0658,23,Male,Research & Development,Research Scientist,Masters,35806.0,Yes,2.0,3,1,0,0,No
+EMP-0659,26,Male,Human Resources,HR Manager,Masters,38294.0,No,4.0,3,11,2,2,No
+EMP-0660,35,Male,Research & Development,Research Manager,Bachelors,63636.0,No,1.0,3,16,11,5,No
+EMP-0661,47,Female,Research & Development,Research Scientist,Bachelors,90980.0,No,3.0,3,11,23,10,No
+EMP-0662,30,Male,Finance,Finance Manager,Bachelors,40141.0,No,4.0,3,9,7,7,No
+EMP-0663,29,Male,Human Resources,Recruiter,Bachelors,41432.0,Yes,3.0,3,2,4,4,Yes
+EMP-0664,53,Female,Sales,Business Development,High School,93262.0,No,3.0,3,7,27,10,No
+EMP-0665,52,Female,Sales,Business Development,Masters,94464.0,No,3.0,2,19,28,8,No
+EMP-0666,26,Male,Sales,Sales Executive,Bachelors,22459.0,No,3.0,3,18,1,1,No
+EMP-0667,56,Male,Sales,Sales Manager,Bachelors,95911.0,Yes,4.0,2,29,30,7,Yes
+EMP-0668,22,Male,Sales,Sales Executive,Bachelors,23739.0,No,1.0,3,20,0,0,No
+EMP-0669,49,Female,Sales,Sales Executive,Bachelors,91548.0,No,3.0,3,7,25,2,No
+EMP-0670,24,Male,Research & Development,Research Scientist,High School,25096.0,Yes,4.0,4,23,0,0,No
+EMP-0671,21,Female,Sales,Sales Manager,Bachelors,24361.0,No,3.0,4,9,0,0,Yes
+EMP-0672,39,Male,Finance,Finance Manager,Bachelors,64006.0,No,1.0,2,12,14,4,Yes
+EMP-0673,46,Male,Sales,Business Development,Masters,82104.0,No,3.0,3,29,21,13,No
+EMP-0674,45,Female,Research & Development,Research Manager,Bachelors,78387.0,Yes,2.0,3,3,21,11,No
+EMP-0675,30,Male,Research & Development,Lab Technician,Bachelors,44155.0,Yes,2.0,3,23,4,4,No
+EMP-0676,35,Male,finance,Finance Manager,Bachelors,,No,4.0,4,22,11,3,No
+EMP-0677,42,Male,Sales,Sales Manager,Masters,58269.0,Yes,3.0,4,26,16,6,No
+EMP-0678,41,Female,Research & Development,Research Manager,Bachelors,62980.0,Yes,4.0,4,16,15,3,No
+EMP-0679,42,Male,Finance,Finance Manager,Bachelors,76233.0,No,4.0,1,7,18,8,No
+EMP-0680,56,Male,it,Software Engineer,Bachelors,111486.0,No,,3,23,34,11,No
+EMP-0681,54,Female,IT,Data Analyst,Masters,107085.0,No,1.0,4,26,29,11,No
+EMP-0682,50,Female,Sales,Sales Executive,Bachelors,82687.0,No,3.0,3,5,24,1,No
+EMP-0683,45,Male,Sales,Sales Executive,Bachelors,79736.0,No,2.0,4,25,19,10,No
+EMP-0684,48,Male,Human Resources,HR Executive,High School,89583.0,No,4.0,2,23,26,13,No
+EMP-0685,21,Female,Finance,Financial Analyst,High School,32200.0,Yes,2.0,3,7,0,0,No
+EMP-0686,24,Male,Research & Development,Lab Technician,Bachelors,27589.0,Yes,,3,28,2,2,No
+EMP-0687,27,Male,Research & Development,Research Manager,Bachelors,38217.0,No,3.0,2,19,5,5,No
+EMP-0688,29,Female,Sales,Sales Executive,Masters,37889.0,No,2.0,3,17,3,3,No
+EMP-0689,56,Male,it,System Admin,Masters,99378.0,No,2.0,3,16,31,12,No
+EMP-0690,39,Male,Sales,Sales Executive,Bachelors,76296.0,No,3.0,3,21,17,5,No
+EMP-0691,21,Female,Research & Development,Lab Technician,Bachelors,25941.0,No,1.0,3,24,0,0,No
+EMP-0692,30,Male,Research & Development,Lab Technician,Bachelors,40163.0,Yes,1.0,3,21,6,3,No
+EMP-0693,56,Male,research & development,Lab Technician,High School,112847.0,Yes,,3,26,34,14,No
+EMP-0694,29,Male,Sales,Sales Executive,Masters,50860.0,No,4.0,4,19,7,7,No
+EMP-0695,52,Female,Sales,Sales Manager,PhD,94873.0,No,3.0,3,25,29,8,No
+EMP-0696,52,Male,Human Resources,HR Executive,Bachelors,99110.0,No,3.0,3,18,27,0,No
+EMP-0697,26,Female,Research & Development,Research Manager,Bachelors,42628.0,Yes,3.0,4,19,4,4,No
+EMP-0698,37,Female,Human Resources,HR Executive,Bachelors,,No,3.0,4,28,15,8,No
+EMP-0699,30,Male,Sales,Business Development,Masters,34260.0,No,4.0,2,4,5,5,No
+EMP-0700,47,Female,Research & Development,Research Scientist,Masters,92780.0,Yes,1.0,4,26,24,11,Yes
+EMP-0701,55,Male,Research & Development,Research Manager,Masters,110708.0,No,3.0,2,1,33,9,No
+EMP-0702,41,Male,Sales,Sales Manager,Masters,62961.0,No,4.0,2,27,16,4,Yes
+EMP-0703,45,Male,Research & Development,Research Manager,Bachelors,77073.0,No,4.0,3,4,23,11,No
+EMP-0704,48,Female,Sales,Sales Manager,Masters,94277.0,No,2.0,3,4,24,1,No
+EMP-0705,35,Male,Sales,Sales Manager,Masters,50011.0,Yes,2.0,4,9,9,9,No
+EMP-0706,24,Male,Finance,Finance Manager,Bachelors,18803.0,No,4.0,3,8,0,0,Yes
+EMP-0707,49,Male,Research & Development,Research Scientist,Bachelors,99062.0,Yes,1.0,4,2,27,11,Yes
+EMP-0708,29,Female,it,Software Engineer,Masters,49415.0,No,4.0,3,29,6,6,No
+EMP-0709,47,Female,SALES ,Sales Executive,Bachelors,71072.0,No,4.0,3,23,21,6,No
+EMP-0710,46,Male,IT,Software Engineer,Masters,90324.0,No,4.0,3,6,22,1,No
+EMP-0711,39,Male,IT,Software Engineer,Masters,70507.0,No,1.0,4,23,14,1,No
+EMP-0712,48,Male,Human Resources,HR Manager,Masters,96005.0,No,4.0,3,11,25,9,No
+EMP-0713,37,Male,Research & Development,Research Scientist,Masters,64936.0,No,3.0,4,4,13,13,No
+EMP-0714,40,Female,Research & Development,Lab Technician,Bachelors,70817.0,No,4.0,4,14,15,13,No
+EMP-0715,43,Female,Research & Development,Lab Technician,Masters,82154.0,No,1.0,2,21,21,11,No
+EMP-0716,52,Female,Finance,Financial Analyst,Bachelors,91016.0,No,1.0,3,22,27,9,No
+EMP-0717,53,Female,IT,System Admin,Bachelors,103597.0,No,3.0,4,9,29,0,No
+EMP-0718,25,Female,Finance,Finance Manager,High School,31592.0,No,1.0,4,2,1,1,No
+EMP-0719,54,Female,sales,Sales Manager,Bachelors,103629.0,No,3.0,3,27,32,6,No
+EMP-0720,31,Female,IT,System Admin,Bachelors,,No,4.0,3,25,6,6,No
+EMP-0721,23,Male,Finance,Accountant,PhD,30941.0,Yes,3.0,3,26,0,0,No
+EMP-0722,53,Male,Sales,Sales Executive,Bachelors,95577.0,Yes,4.0,3,1,31,14,Yes
+EMP-0723,31,Male,Sales,Sales Manager,Bachelors,45646.0,Yes,1.0,3,4,6,2,No
+EMP-0724,36,Male,IT,Software Engineer,Bachelors,65673.0,No,2.0,3,12,14,11,No
+EMP-0725,38,Male,Research & Development,Lab Technician,High School,57089.0,No,1.0,3,5,15,10,No
+EMP-0726,50,Male,IT,Data Analyst,Masters,91579.0,No,2.0,3,9,26,6,Yes
+EMP-0727,30,Female,Sales,Sales Executive,Bachelors,38474.0,No,4.0,3,22,7,6,No
+EMP-0728,38,Male,it,System Admin,Masters,61834.0,No,1.0,3,4,12,6,Yes
+EMP-0729,39,Female,Sales,Sales Executive,Masters,56096.0,No,3.0,3,16,13,1,Yes
+EMP-0730,56,Male,Sales,Sales Executive,Bachelors,102254.0,Yes,3.0,3,2,30,5,No
+EMP-0731,33,Female,Sales,Sales Manager,Masters,49667.0,Yes,4.0,3,16,11,1,No
+EMP-0732,23,Female,IT,Data Analyst,Bachelors,23586.0,No,1.0,2,16,0,0,No
+EMP-0733,30,Male,Human Resources,HR Manager,Bachelors,53307.0,No,2.0,3,21,7,7,No
+EMP-0734,21,Male,Research & Development,Lab Technician,Masters,28345.0,No,1.0,3,24,0,0,No
+EMP-0735,47,Male,Research & Development,Research Manager,Masters,78867.0,Yes,3.0,4,24,24,2,No
+EMP-0736,28,Male,IT,System Admin,Bachelors,,No,2.0,3,22,5,5,No
+EMP-0737,37,Male,Research & Development,Research Manager,High School,53178.0,Yes,4.0,2,11,11,1,Yes
+EMP-0738,29,Female,IT,Data Analyst,High School,37990.0,Yes,3.0,4,1,6,6,No
+EMP-0739,26,Male,Research & Development,Lab Technician,Bachelors,25562.0,Yes,3.0,3,15,1,1,No
+EMP-0740,45,Female,Research & Development,Lab Technician,PhD,66905.0,Yes,3.0,4,24,19,13,No
+EMP-0741,48,Female,Research & Development,Research Manager,Bachelors,98650.0,No,1.0,3,4,25,5,No
+EMP-0742,53,Female,Research & Development,Lab Technician,Bachelors,110280.0,Yes,3.0,3,18,31,1,Yes
+EMP-0743,57,Male,IT,Software Engineer,Masters,107982.0,No,4.0,3,17,33,4,No
+EMP-0744,29,Male,Research & Development,Research Scientist,Bachelors,35774.0,No,4.0,3,7,5,1,Yes
+EMP-0745,38,Male,Sales,Sales Manager,Bachelors,62872.0,Yes,4.0,2,18,14,2,No
+EMP-0746,41,Male,Finance,Accountant,Masters,65150.0,Yes,4.0,2,13,15,2,Yes
+EMP-0747,22,Male,Research & Development,Research Scientist,Masters,32001.0,No,1.0,3,20,0,0,No
+EMP-0748,56,Male,Research & Development,Research Manager,Masters,97979.0,Yes,2.0,4,20,30,5,No
+EMP-0749,57,Female,Finance,Financial Analyst,Bachelors,98362.0,No,1.0,3,29,32,9,No
+EMP-0750,35,Male,Human Resources,HR Manager,Masters,55673.0,No,2.0,1,10,13,2,No
+EMP-0751,48,Female,Sales,Business Development,Bachelors,91483.0,Yes,1.0,3,1,26,2,No
+EMP-0752,38,Female,Finance,Accountant,Bachelors,71477.0,No,3.0,3,2,14,12,No
+EMP-0753,54,Male,Human Resources,HR Executive,PhD,104231.0,Yes,3.0,3,17,30,11,No
+EMP-0754,42,Male,Research & Development,Lab Technician,Bachelors,63391.0,No,4.0,3,22,18,12,No
+EMP-0755,31,Male,Sales,Sales Executive,Masters,41967.0,No,4.0,3,29,8,0,No
+EMP-0756,33,Male,IT,System Admin,Bachelors,51693.0,Yes,4.0,4,3,8,6,No
+EMP-0757,24,Male,Human Resources,Recruiter,High School,35206.0,Yes,1.0,2,17,0,0,No
+EMP-0758,42,Male,Research & Development,Lab Technician,Masters,69111.0,No,1.0,3,12,17,7,No
+EMP-0759,27,Female,Finance,Finance Manager,Bachelors,35963.0,No,3.0,3,24,2,1,No
+EMP-0760,44,Female,IT,System Admin,Masters,82001.0,Yes,2.0,3,12,20,3,No
+EMP-0761,24,Female,Sales,Sales Manager,High School,34181.0,No,2.0,3,20,2,2,No
+EMP-0762,48,Female,research & development,Research Manager,Masters,85969.0,No,,4,10,24,6,No
+EMP-0763,35,Female,Sales,Business Development,Bachelors,52833.0,No,2.0,4,7,10,7,No
+EMP-0764,21,Female,IT,System Admin,Bachelors,23012.0,Yes,3.0,3,10,0,0,Yes
+EMP-0765,23,Male,Sales,Sales Executive,Bachelors,27791.0,No,3.0,3,18,0,0,No
+EMP-0766,34,Male,Research & Development,Lab Technician,Masters,47673.0,No,3.0,3,22,8,5,No
+EMP-0767,21,Male,IT,Data Analyst,Masters,34257.0,Yes,3.0,3,6,0,0,No
+EMP-0768,41,Female,IT,Data Analyst,Masters,65164.0,No,3.0,3,7,15,4,Yes
+EMP-0769,49,Female,research & development,Research Scientist,Bachelors,90733.0,No,2.0,3,28,26,9,No
+EMP-0770,25,Female,IT,Software Engineer,Bachelors,35374.0,No,2.0,3,17,1,1,No
+EMP-0771,30,Male,Sales,Sales Manager,Bachelors,49745.0,Yes,2.0,3,12,7,7,Yes
+EMP-0772,48,Male,IT,Software Engineer,Bachelors,85650.0,No,4.0,4,17,24,12,No
+EMP-0773,41,Male,Sales,Sales Manager,Bachelors,71271.0,No,4.0,4,18,15,2,No
+EMP-0774,27,Female,Research & Development,Research Scientist,PhD,29617.0,No,3.0,3,14,2,2,No
+EMP-0775,23,Female,IT,System Admin,Masters,33833.0,No,,2,11,0,0,No
+EMP-0776,40,Female,Sales,Business Development,Bachelors,73963.0,No,3.0,4,2,16,5,No
+EMP-0777,39,Male,Sales,Sales Manager,Bachelors,65201.0,No,3.0,3,21,14,3,No
+EMP-0778,55,Female,IT,Software Engineer,Masters,94230.0,Yes,3.0,4,1,29,7,No
+EMP-0779,24,Male,IT,Software Engineer,Bachelors,25601.0,No,3.0,2,11,0,0,No
+EMP-0780,25,Male,Human Resources,Recruiter,Bachelors,,No,3.0,3,2,0,0,No
+EMP-0781,21,Male,IT,System Admin,Bachelors,25382.0,Yes,3.0,3,16,0,0,Yes
+EMP-0782,24,Male,Research & Development,Research Scientist,Bachelors,34457.0,No,4.0,4,22,0,0,No
+EMP-0783,32,Male,Sales,Sales Executive,Masters,54841.0,No,1.0,2,3,10,8,No
+EMP-0784,47,Male,Research & Development,Research Scientist,Bachelors,93430.0,No,4.0,3,20,25,4,No
+EMP-0785,43,Male,Sales,Sales Executive,High School,71267.0,Yes,1.0,3,1,21,7,No
+EMP-0786,45,Female,Finance,Accountant,Bachelors,84074.0,Yes,1.0,4,21,21,5,Yes
+EMP-0787,41,Male,Human Resources,HR Executive,Masters,65470.0,No,4.0,4,20,17,2,No
+EMP-0788,44,Female,Research & Development,Lab Technician,Bachelors,71898.0,No,4.0,4,8,20,14,No
+EMP-0789,45,Male,Research & Development,Research Scientist,Bachelors,80984.0,Yes,1.0,4,19,19,7,No
+EMP-0790,52,Male,Finance,Finance Manager,Masters,92165.0,No,3.0,1,26,28,11,No
+EMP-0791,52,Male,Sales,Sales Manager,PhD,101257.0,No,2.0,2,1,29,8,No
+EMP-0792,25,Female,Human Resources,HR Executive,PhD,45012.0,Yes,3.0,3,29,3,3,No
+EMP-0793,56,Male,Research & Development,Research Manager,Masters,99341.0,No,4.0,3,26,30,12,No
+EMP-0794,36,Male,Human Resources,HR Manager,Bachelors,66622.0,No,4.0,4,5,14,3,No
+EMP-0795,53,Female,Sales,Business Development,Bachelors,99913.0,No,3.0,4,1,29,13,No
+EMP-0796,41,Female,IT,Software Engineer,Bachelors,57121.0,Yes,3.0,3,11,15,13,No
+EMP-0797,29,Female,Finance,Accountant,Bachelors,37139.0,Yes,3.0,3,21,4,4,No
+EMP-0798,26,Female,Research & Development,Research Scientist,PhD,33055.0,No,2.0,4,9,3,3,No
+EMP-0799,55,Male,IT,Software Engineer,Masters,96134.0,No,4.0,3,5,31,5,No
+EMP-0800,42,Male,Finance,Financial Analyst,Masters,,No,4.0,2,2,18,0,No
+EMP-0801,25,Female,IT,Data Analyst,Bachelors,30869.0,No,3.0,3,13,2,2,No
+EMP-0802,43,Male,Sales,Business Development,Masters,83748.0,Yes,2.0,3,18,20,7,No
+EMP-0803,37,Female,Research & Development,Research Scientist,Masters,57782.0,No,2.0,3,26,12,0,No
+EMP-0804,32,Female,Human Resources,Recruiter,Bachelors,57381.0,Yes,1.0,3,25,8,2,No
+EMP-0805,43,Female,Research & Development,Lab Technician,Masters,72928.0,Yes,4.0,1,12,19,0,No
+EMP-0806,36,Male,IT ,Software Engineer,Bachelors,71462.0,No,3.0,4,14,14,8,No
+EMP-0807,23,Female,Finance,Accountant,High School,29244.0,Yes,2.0,3,5,0,0,Yes
+EMP-0808,50,Male,Finance,Financial Analyst,Masters,96464.0,No,3.0,3,27,24,8,No
+EMP-0809,42,Male,Research & Development,Lab Technician,Masters,73965.0,No,,4,24,20,12,No
+EMP-0810,29,Male,Sales,Sales Manager,High School,31647.0,Yes,1.0,3,10,3,3,No
+EMP-0811,49,Female,Finance,Financial Analyst,Bachelors,97125.0,No,4.0,3,20,26,1,No
+EMP-0812,57,Male,IT,Data Analyst,PhD,108230.0,No,4.0,4,2,31,3,Yes
+EMP-0813,43,Female,Sales,Sales Executive,Masters,74813.0,No,4.0,3,4,17,11,No
+EMP-0814,33,Male,Finance,Financial Analyst,Masters,58264.0,Yes,3.0,4,12,11,10,No
+EMP-0815,52,Male,IT,Software Engineer,Bachelors,93622.0,No,2.0,3,11,27,10,No
+EMP-0816,43,Male,research & development,Research Scientist,High School,70317.0,No,3.0,2,4,17,9,No
+EMP-0817,37,Female,human resources,HR Manager,Bachelors,55150.0,No,2.0,3,11,11,5,No
+EMP-0818,41,Female,Research & Development,Lab Technician,Bachelors,61068.0,No,2.0,3,9,16,14,No
+EMP-0819,22,Female,Sales,Sales Executive,Bachelors,22644.0,No,3.0,4,10,0,0,No
+EMP-0820,57,Female,Research & Development,Lab Technician,Bachelors,105616.0,Yes,3.0,3,27,32,6,No
+EMP-0821,26,Male,it,Data Analyst,Bachelors,44890.0,No,4.0,4,6,4,2,No
+EMP-0822,38,Male,Sales,Sales Manager,Bachelors,68881.0,Yes,1.0,4,15,15,2,No
+EMP-0823,50,Female,Research & Development,Research Manager,Masters,102552.0,No,3.0,3,10,28,11,No
+EMP-0824,42,Female,Research & Development,Research Scientist,Bachelors,67313.0,No,4.0,4,22,19,9,No
+EMP-0825,53,Female,research & development,Research Manager,Bachelors,102402.0,No,4.0,3,21,30,11,No
+EMP-0826,50,Female,Finance,Financial Analyst,High School,99989.0,Yes,4.0,3,6,28,7,Yes
+EMP-0827,37,Male,Research & Development,Research Manager,Bachelors,54723.0,No,4.0,4,1,13,4,No
+EMP-0828,52,Female,Research & Development,Lab Technician,High School,104306.0,No,4.0,3,29,30,3,No
+EMP-0829,34,Female,IT,System Admin,PhD,50458.0,No,2.0,3,21,8,6,No
+EMP-0830,30,Male,Research & Development,Lab Technician,Masters,35733.0,No,3.0,3,28,4,4,No
+EMP-0831,56,Female,Sales,Business Development,Bachelors,106412.0,Yes,1.0,3,22,32,12,No
+EMP-0832,54,Male,Research & Development,Research Manager,High School,100194.0,No,1.0,3,24,31,8,No
+EMP-0833,29,Female,Sales,Business Development,Bachelors,41248.0,No,2.0,3,20,5,5,No
+EMP-0834,48,Male,Sales,Sales Executive,Masters,89894.0,No,1.0,3,21,22,4,No
+EMP-0835,31,Female,Research & Development,Research Manager,Bachelors,48089.0,No,2.0,2,4,7,7,No
+EMP-0836,34,Female,Research & Development,Research Scientist,Bachelors,56346.0,No,2.0,1,23,12,11,No
+EMP-0837,39,Female,Finance,Financial Analyst,Masters,66579.0,No,1.0,3,26,15,12,Yes
+EMP-0838,35,Female,Research & Development,Research Manager,Masters,64970.0,Yes,4.0,3,22,12,7,No
+EMP-0839,48,Female,Human Resources,HR Manager,Masters,87980.0,No,1.0,4,14,26,9,Yes
+EMP-0840,44,Male,Human Resources,HR Manager,Masters,74943.0,No,4.0,3,20,19,0,No
+EMP-0841,28,Female,SALES ,Business Development,Masters,25432.0,Yes,2.0,3,22,2,2,No
+EMP-0842,29,Male,Human Resources,HR Executive,Bachelors,31566.0,No,4.0,3,29,3,3,No
+EMP-0843,53,Male,Sales,Business Development,Bachelors,101680.0,No,4.0,3,20,29,5,No
+EMP-0844,53,Male,Finance,Financial Analyst,Masters,97810.0,No,3.0,3,28,31,12,No
+EMP-0845,39,Male,Sales,Sales Manager,Masters,70044.0,No,3.0,4,8,14,2,No
+EMP-0846,23,Female,research & development,Research Manager,PhD,25748.0,No,1.0,4,11,1,1,No
+EMP-0847,30,Female,Sales,Sales Executive,High School,40660.0,Yes,4.0,4,15,4,4,Yes
+EMP-0848,21,Female,Finance,Accountant,Bachelors,20390.0,No,4.0,4,19,0,0,No
+EMP-0849,49,Female,Research & Development,Lab Technician,Bachelors,80310.0,No,4.0,3,8,24,9,No
+EMP-0850,54,Male,Human Resources,HR Manager,Bachelors,109957.0,No,3.0,3,13,30,10,No
+EMP-0851,33,Male,Sales,Sales Executive,Bachelors,49871.0,No,2.0,4,18,10,10,No
+EMP-0852,21,Male,it,System Admin,Masters,22781.0,Yes,4.0,3,22,0,0,No
+EMP-0853,54,Female,Sales,Sales Manager,High School,102606.0,No,2.0,4,24,31,4,No
+EMP-0854,49,Female,Finance,Accountant,Masters,82825.0,No,3.0,3,17,23,7,No
+EMP-0855,33,Female,Sales,Sales Manager,Masters,46039.0,No,1.0,4,6,9,9,No
+EMP-0856,49,Female,Sales,Business Development,Bachelors,85587.0,No,4.0,3,25,25,9,No
+EMP-0857,44,Male,Sales,Sales Executive,Bachelors,77361.0,No,1.0,4,15,22,3,Yes
+EMP-0858,46,Female,Research & Development,Lab Technician,Masters,85891.0,No,2.0,3,13,22,1,No
+EMP-0859,37,Female,Research & Development,Research Manager,Masters,66560.0,No,3.0,3,26,15,2,No
+EMP-0860,27,Male,SALES ,Sales Manager,Masters,35935.0,No,4.0,3,26,5,5,No
+EMP-0861,33,Male,IT,System Admin,Masters,53863.0,No,3.0,4,18,10,10,No
+EMP-0862,25,Female,Research & Development,Research Manager,PhD,32668.0,No,2.0,4,11,1,1,No
+EMP-0863,46,Female,Research & Development,Research Scientist,Bachelors,82961.0,No,1.0,3,13,24,12,No
+EMP-0864,23,Male,Research & Development,Research Manager,Masters,26814.0,No,4.0,3,1,0,0,No
+EMP-0865,27,Female,Research & Development,Lab Technician,Masters,27597.0,Yes,4.0,3,18,2,2,No
+EMP-0866,21,Male,Research & Development,Research Manager,Masters,18907.0,No,4.0,4,5,0,0,No
+EMP-0867,37,Male,Sales,Business Development,High School,58913.0,Yes,3.0,3,6,14,5,No
+EMP-0868,45,Female,Sales,Sales Executive,PhD,88925.0,No,4.0,3,1,23,8,No
+EMP-0869,23,Male,IT,System Admin,Bachelors,24592.0,No,3.0,3,7,0,0,No
+EMP-0870,35,Female,Finance,Finance Manager,Masters,49397.0,No,3.0,3,27,9,3,No
+EMP-0871,49,Female,Research & Development,Lab Technician,Bachelors,88554.0,No,3.0,2,4,23,8,No
+EMP-0872,52,Female,Sales,Sales Executive,Bachelors,108289.0,Yes,3.0,3,9,29,1,No
+EMP-0873,46,Female,Human Resources,HR Executive,Bachelors,77303.0,No,4.0,4,15,24,1,No
+EMP-0874,36,Male,Research & Development,Research Scientist,Bachelors,59071.0,No,3.0,4,6,12,8,No
+EMP-0875,45,Female,Sales,Business Development,Bachelors,89348.0,No,2.0,2,25,22,11,No
+EMP-0876,48,Female,Sales,Sales Executive,Masters,86020.0,Yes,2.0,4,17,25,6,No
+EMP-0877,29,Male,IT,System Admin,High School,51643.0,No,1.0,3,20,7,6,No
+EMP-0878,21,Female,Human Resources,Recruiter,Bachelors,30772.0,No,3.0,3,18,0,0,No
+EMP-0879,49,Female,Sales,Sales Manager,Bachelors,98265.0,No,2.0,1,22,26,12,No
+EMP-0880,42,Female,Sales,Sales Manager,Bachelors,65193.0,No,1.0,3,4,17,10,No
+EMP-0881,36,Female,Sales,Sales Manager,Bachelors,47113.0,No,3.0,4,9,11,5,No
+EMP-0882,27,Male,Human Resources,HR Manager,Bachelors,32224.0,No,3.0,2,14,1,1,Yes
+EMP-0883,34,Male,Sales,Sales Manager,Bachelors,50991.0,No,4.0,3,3,12,6,No
+EMP-0884,49,Female,sales,Business Development,Masters,82569.0,No,3.0,4,1,24,10,No
+EMP-0885,39,Male,it,System Admin,Bachelors,67660.0,Yes,4.0,3,27,17,13,No
+EMP-0886,39,Male,Sales,Sales Executive,Bachelors,62473.0,No,4.0,4,29,13,5,No
+EMP-0887,22,Male,Human Resources,Recruiter,Bachelors,31918.0,No,4.0,4,11,0,0,No
+EMP-0888,35,Male,Sales,Business Development,PhD,56761.0,No,3.0,2,1,12,1,Yes
+EMP-0889,23,Female,Sales,Sales Manager,Bachelors,34533.0,Yes,2.0,4,12,0,0,Yes
+EMP-0890,31,Male,Sales,Business Development,Bachelors,54691.0,No,4.0,3,25,9,3,No
+EMP-0891,50,Female,IT,Data Analyst,Bachelors,100872.0,Yes,2.0,3,9,26,8,Yes
+EMP-0892,38,Female,IT,Software Engineer,Bachelors,62430.0,No,2.0,3,5,16,14,No
+EMP-0893,22,Male,IT,Software Engineer,High School,26145.0,Yes,3.0,3,15,0,0,No
+EMP-0894,52,Female,Research & Development,Research Manager,High School,90796.0,No,1.0,4,18,26,0,No
+EMP-0895,28,Male,Human Resources,HR Executive,Bachelors,30521.0,Yes,,3,9,2,2,No
+EMP-0896,42,Female,Sales,Business Development,Bachelors,72127.0,Yes,3.0,2,13,17,7,Yes
+EMP-0897,26,Female,Research & Development,Research Scientist,Bachelors,39278.0,No,3.0,4,28,3,3,No
+EMP-0898,32,Male,FINANCE ,Financial Analyst,Masters,,No,3.0,3,13,9,0,No
+EMP-0899,56,Female,Sales,Sales Manager,PhD,97885.0,Yes,3.0,3,24,30,3,No
+EMP-0900,35,Male,Sales,Sales Manager,Bachelors,45916.0,No,1.0,3,13,9,0,No
+EMP-0901,48,Female,Sales,Sales Manager,Masters,81587.0,No,3.0,4,27,23,5,No
+EMP-0902,38,Female,Sales,Business Development,PhD,59364.0,No,4.0,2,10,15,1,No
+EMP-0903,22,Male,Sales,Sales Executive,Masters,25806.0,No,3.0,3,10,0,0,Yes
+EMP-0904,33,Male,Human Resources,Recruiter,Bachelors,,No,4.0,3,22,10,4,No
+EMP-0905,35,Male,Research & Development,Lab Technician,Masters,48745.0,No,2.0,2,7,9,6,No
+EMP-0906,40,Female,Finance,Finance Manager,Bachelors,63355.0,No,2.0,3,28,18,1,No
+EMP-0907,49,Male,IT,Software Engineer,Bachelors,90579.0,Yes,2.0,3,22,25,5,No
+EMP-0908,49,Male,Research & Development,Research Manager,Bachelors,89464.0,No,3.0,3,5,27,5,No
+EMP-0909,23,Male,Sales,Sales Executive,Bachelors,27039.0,No,4.0,1,20,0,0,No
+EMP-0910,39,Male,Research & Development,Research Manager,Bachelors,65045.0,No,4.0,3,7,15,4,No
+EMP-0911,23,Female,Human Resources,HR Executive,Bachelors,21746.0,No,3.0,4,20,0,0,No
+EMP-0912,34,Female,Sales,Sales Executive,Masters,44380.0,No,3.0,3,10,8,2,No
+EMP-0913,24,Female,Human Resources,HR Manager,Bachelors,31827.0,No,4.0,3,10,0,0,No
+EMP-0914,31,Female,Research & Development,Research Scientist,Bachelors,55055.0,No,2.0,3,26,8,8,No
+EMP-0915,51,Female,Research & Development,Lab Technician,Bachelors,88385.0,No,2.0,3,25,25,14,No
+EMP-0916,52,Female,Research & Development,Lab Technician,Bachelors,87920.0,No,4.0,1,21,27,9,No
+EMP-0917,47,Male,Research & Development,Lab Technician,Bachelors,71432.0,No,3.0,3,24,21,10,No
+EMP-0918,50,Female,Finance,Finance Manager,PhD,92685.0,No,4.0,3,28,25,11,No
+EMP-0919,22,Male,IT,System Admin,High School,28703.0,Yes,2.0,4,13,0,0,No
+EMP-0920,29,Male,sales,Business Development,Bachelors,37688.0,No,4.0,3,15,6,6,No
+EMP-0921,48,Male,IT,System Admin,Masters,84709.0,No,2.0,4,28,23,0,No
+EMP-0922,51,Male,Research & Development,Research Scientist,High School,95411.0,No,2.0,3,28,29,5,No
+EMP-0923,54,Female,Finance,Accountant,Masters,105646.0,Yes,,4,6,29,5,Yes
+EMP-0924,35,Female,IT,System Admin,Bachelors,60670.0,No,2.0,3,20,12,2,Yes
+EMP-0925,45,Female,Research & Development,Research Scientist,Bachelors,76258.0,No,2.0,3,12,20,1,No
+EMP-0926,56,Male,SALES ,Sales Executive,Bachelors,99663.0,No,,4,19,30,11,No
+EMP-0927,28,Female,Sales,Sales Manager,Bachelors,40689.0,No,,2,11,2,1,No
+EMP-0928,29,Female,Research & Development,Lab Technician,Bachelors,39210.0,No,4.0,3,6,6,6,No
+EMP-0929,57,Female,Human Resources,HR Manager,Masters,105844.0,Yes,3.0,2,1,33,12,No
+EMP-0930,52,Female,Sales,Sales Manager,Masters,90737.0,Yes,1.0,4,2,26,8,Yes
+EMP-0931,37,Female,Sales,Sales Executive,Masters,66025.0,No,2.0,1,23,15,10,No
+EMP-0932,55,Female,IT,System Admin,Masters,112342.0,No,1.0,4,15,32,4,No
+EMP-0933,57,Male,Finance,Accountant,Bachelors,106456.0,Yes,3.0,3,4,32,6,Yes
+EMP-0934,39,Male,Research & Development,Research Scientist,Masters,64193.0,Yes,1.0,1,5,14,11,No
+EMP-0935,49,Female,Sales,Sales Executive,Bachelors,96946.0,Yes,4.0,3,15,27,4,Yes
+EMP-0936,27,Male,Sales,Sales Manager,Masters,31364.0,No,1.0,3,11,1,1,No
+EMP-0937,48,Male,Sales,Sales Manager,Bachelors,91361.0,Yes,2.0,3,10,25,12,Yes
+EMP-0938,29,Female,Finance,Financial Analyst,Masters,51656.0,No,4.0,3,17,7,3,No
+EMP-0939,48,Male,Sales,Business Development,Masters,86888.0,No,4.0,3,2,22,7,Yes
+EMP-0940,26,Female,Research & Development,Research Scientist,Bachelors,42000.0,Yes,1.0,2,20,3,3,Yes
+EMP-0941,49,Male,Sales,Business Development,High School,91310.0,No,4.0,3,24,24,10,No
+EMP-0942,37,Female,Research & Development,Lab Technician,Bachelors,62433.0,Yes,3.0,4,10,14,13,No
+EMP-0943,36,Male,Human Resources,Recruiter,Bachelors,61099.0,No,4.0,4,20,12,9,No
+EMP-0944,43,Male,IT,Software Engineer,Masters,72674.0,No,3.0,4,3,20,12,No
+EMP-0945,51,Male,Sales,Sales Executive,PhD,96624.0,No,3.0,3,19,27,10,No
+EMP-0946,23,Male,Sales,Sales Manager,Bachelors,35618.0,No,4.0,4,28,0,0,No
+EMP-0947,41,Female,Sales,Sales Manager,Bachelors,70832.0,Yes,2.0,3,5,17,6,No
+EMP-0948,46,Male,Finance,Finance Manager,Masters,76760.0,Yes,3.0,1,3,21,9,No
+EMP-0949,56,Female,IT,Data Analyst,Bachelors,106018.0,No,3.0,4,8,30,14,No
+EMP-0950,57,Female,Human Resources,HR Manager,Bachelors,108853.0,No,1.0,4,5,33,4,No
+EMP-0951,42,Male,Human Resources,HR Executive,Masters,72010.0,No,1.0,3,28,18,10,No
+EMP-0952,32,Male,Human Resources,HR Manager,Masters,,No,1.0,3,12,7,5,No
+EMP-0953,33,Female,Sales,Sales Manager,High School,54183.0,No,3.0,3,14,9,4,No
+EMP-0954,31,Male,Finance,Accountant,Bachelors,48437.0,No,3.0,3,7,9,6,No
+EMP-0955,36,Female,Research & Development,Research Scientist,Masters,46424.0,No,3.0,4,11,11,11,No
+EMP-0956,28,Male,Research & Development,Research Manager,Masters,43633.0,No,1.0,3,8,6,1,No
+EMP-0957,22,Female,Research & Development,Lab Technician,Masters,22068.0,No,3.0,4,5,0,0,No
+EMP-0958,50,Male,Sales,Sales Executive,Bachelors,83253.0,Yes,4.0,3,8,26,14,No
+EMP-0959,50,Male,Sales,Business Development,Masters,89204.0,Yes,3.0,4,12,28,9,No
+EMP-0960,32,Female,IT,System Admin,Bachelors,52314.0,No,3.0,4,15,8,8,No
+EMP-0961,30,Female,Sales,Sales Manager,Masters,45914.0,No,4.0,3,19,5,2,No
+EMP-0962,31,Female,Human Resources,HR Manager,Bachelors,52784.0,No,4.0,3,16,7,7,No
+EMP-0963,35,Male,Sales,Business Development,Bachelors,65280.0,Yes,3.0,4,14,13,12,No
+EMP-0964,36,Male,Research & Development,Research Scientist,PhD,57919.0,No,4.0,3,28,14,5,Yes
+EMP-0965,37,Male,Research & Development,Research Manager,Bachelors,65993.0,Yes,3.0,3,7,13,12,No
+EMP-0966,46,Male,Research & Development,Lab Technician,Bachelors,87443.0,Yes,4.0,3,8,23,9,No
+EMP-0967,22,Female,IT,Software Engineer,Masters,30748.0,No,2.0,3,7,0,0,No
+EMP-0968,32,Female,Research & Development,Research Scientist,Masters,51966.0,Yes,2.0,4,18,7,6,Yes
+EMP-0969,46,Male,Research & Development,Research Manager,Masters,84503.0,No,1.0,3,24,22,3,No
+EMP-0970,43,Male,Research & Development,Lab Technician,Bachelors,80552.0,No,4.0,4,6,20,13,No
+EMP-0971,38,Male,Human Resources,Recruiter,Bachelors,63951.0,No,3.0,3,26,16,2,No
+EMP-0972,52,Female,Finance,Finance Manager,Masters,86658.0,No,2.0,4,19,26,7,No
+EMP-0973,23,Female,IT,System Admin,High School,31214.0,Yes,2.0,3,4,0,0,No
+EMP-0974,23,Male,SALES ,Sales Executive,Masters,30446.0,Yes,4.0,3,23,0,0,No
+EMP-0975,50,Female,Sales,Sales Executive,Bachelors,89863.0,No,4.0,3,3,27,10,No
+EMP-0976,21,Male,Sales,Sales Manager,Masters,20872.0,No,3.0,4,17,0,0,No
+EMP-0977,50,Male,Human Resources,HR Manager,Bachelors,98868.0,No,3.0,3,22,25,5,No
+EMP-0978,52,Female,Sales,Business Development,Bachelors,101623.0,Yes,3.0,4,19,30,9,No
+EMP-0979,48,Female,Research & Development,Research Manager,Masters,85200.0,No,3.0,3,27,25,10,No
+EMP-0980,41,Female,Human Resources,Recruiter,Bachelors,67620.0,No,4.0,3,15,15,10,No
+EMP-0981,33,Female,RESEARCH & DEVELOPMENT ,Lab Technician,Masters,57590.0,No,1.0,4,26,11,0,No
+EMP-0982,47,Male,IT,Software Engineer,Masters,85446.0,No,3.0,3,6,25,4,No
+EMP-0983,56,Female,Sales,Sales Executive,Masters,105466.0,Yes,2.0,3,26,32,6,No
+EMP-0984,27,Female,Sales,Business Development,Masters,37308.0,Yes,3.0,3,12,4,4,No
+EMP-0985,42,Female,IT,System Admin,Bachelors,67204.0,No,3.0,3,19,18,5,Yes
+EMP-0986,30,Female,Research & Development,Research Manager,Bachelors,48090.0,No,3.0,3,6,7,7,No
+EMP-0987,35,Male,IT,System Admin,High School,60282.0,Yes,1.0,3,11,10,1,Yes
+EMP-0988,35,Male,Research & Development,Lab Technician,Bachelors,51175.0,No,3.0,3,20,11,10,No
+EMP-0989,24,Female,Sales,Sales Executive,Bachelors,29559.0,Yes,2.0,3,29,0,0,No
+EMP-0990,52,Female,IT,System Admin,Bachelors,95812.0,Yes,2.0,4,20,26,10,Yes
+EMP-0991,43,Male,IT,Data Analyst,Bachelors,74841.0,No,1.0,3,10,19,14,No
+EMP-0992,26,Male,IT,System Admin,High School,31184.0,Yes,4.0,3,26,3,1,No
+EMP-0993,44,Female,Sales,Business Development,High School,78917.0,No,3.0,2,16,18,10,No
+EMP-0994,40,Male,Human Resources,HR Executive,Masters,70531.0,No,3.0,4,27,16,0,No
+EMP-0995,57,Male,Research & Development,Research Manager,Bachelors,113445.0,Yes,4.0,3,18,33,14,No
+EMP-0996,40,Male,Sales,Sales Executive,Bachelors,61483.0,Yes,3.0,3,14,15,2,Yes
+EMP-0997,32,Male,Finance,Accountant,Masters,44211.0,No,3.0,4,4,8,2,No
+EMP-0998,53,Female,Sales,Sales Executive,High School,105134.0,Yes,3.0,3,27,31,14,No
+EMP-0999,48,Male,Finance,Financial Analyst,PhD,78141.0,No,3.0,4,12,22,11,No
+EMP-1000,28,Male,Research & Development,Lab Technician,Masters,33457.0,No,3.0,3,20,6,6,No
+EMP-1001,21,Female,Sales,Sales Executive,Bachelors,23762.0,No,3.0,2,27,0,0,No
+EMP-1002,57,Female,Research & Development,Research Manager,Masters,115188.0,No,4.0,4,23,32,8,Yes
+EMP-1003,42,Female,IT,Software Engineer,Masters,80127.0,Yes,4.0,2,21,18,10,No
+EMP-1004,26,Male,IT,System Admin,Bachelors,26280.0,Yes,2.0,3,8,2,2,Yes
+EMP-1005,41,Female,IT,Software Engineer,Masters,61818.0,Yes,1.0,2,7,17,3,No
+EMP-1006,52,Male,Human Resources,Recruiter,Bachelors,94259.0,No,3.0,4,26,26,2,No
+EMP-1007,55,Female,IT,Data Analyst,Bachelors,107579.0,No,2.0,3,9,31,14,No
+EMP-1008,35,Male,IT,System Admin,High School,55880.0,Yes,1.0,3,24,13,2,No
+EMP-1009,25,Female,Sales,Sales Executive,Bachelors,33592.0,Yes,4.0,3,25,1,1,No
+EMP-1010,26,Female,Research & Development,Lab Technician,Bachelors,32309.0,No,,3,17,1,1,No
+EMP-1011,45,Male,Sales,Business Development,Masters,77231.0,No,4.0,3,10,23,13,No
+EMP-1012,49,Female,Finance,Finance Manager,High School,88722.0,No,4.0,3,29,25,11,No
+EMP-1013,27,Female,finance,Finance Manager,Bachelors,30770.0,No,4.0,3,28,3,3,No
+EMP-1014,33,Female,Sales,Business Development,Bachelors,48840.0,No,2.0,3,3,10,9,No
+EMP-1015,38,Female,IT,System Admin,Masters,58979.0,No,2.0,3,21,12,4,Yes
+EMP-1016,22,Female,Finance,Financial Analyst,PhD,24945.0,No,3.0,3,25,0,0,Yes
+EMP-1017,28,Male,Sales,Sales Manager,Masters,39155.0,No,2.0,3,8,5,1,No
+EMP-1018,31,Male,Research & Development,Lab Technician,PhD,46685.0,No,2.0,4,14,6,1,Yes
+EMP-1019,53,Female,Finance,Financial Analyst,Masters,97187.0,Yes,2.0,3,26,27,11,No
+EMP-1020,47,Female,Sales,Sales Executive,PhD,87265.0,Yes,2.0,3,7,25,5,Yes
+EMP-1021,40,Male,IT ,Data Analyst,Masters,68457.0,No,2.0,3,16,16,12,No
+EMP-1022,32,Male,Research & Development,Research Manager,High School,50895.0,No,4.0,4,18,10,10,No
+EMP-1023,51,Female,Finance,Finance Manager,Bachelors,93880.0,No,2.0,2,11,27,9,No
+EMP-1024,47,Male,Finance,Financial Analyst,Masters,77186.0,Yes,1.0,3,6,21,1,No
+EMP-1025,52,Female,Finance,Finance Manager,Bachelors,91872.0,No,3.0,3,20,28,11,No
+EMP-1026,30,Female,Research & Development,Lab Technician,Bachelors,36522.0,No,4.0,3,21,5,3,No
+EMP-1027,23,Female,IT,System Admin,Bachelors,29434.0,No,2.0,4,14,0,0,Yes
+EMP-1028,47,Female,IT,Software Engineer,Masters,82567.0,No,1.0,3,21,22,4,No
+EMP-1029,55,Male,Research & Development,Research Scientist,High School,97260.0,No,3.0,3,13,29,0,No
+EMP-1030,51,Male,IT,Data Analyst,Masters,92763.0,No,4.0,4,4,25,14,No
+EMP-1031,35,Male,Sales,Sales Manager,Masters,53852.0,No,4.0,3,20,13,5,No
+EMP-1032,36,Female,Human Resources,HR Manager,PhD,50557.0,No,3.0,4,20,11,0,Yes
+EMP-1033,33,Male,Sales,Business Development,Masters,44944.0,No,2.0,3,11,8,2,No
+EMP-1034,55,Female,Sales,Sales Manager,Masters,112533.0,No,3.0,4,18,32,9,No
+EMP-1035,31,Female,Sales,Sales Executive,Bachelors,54958.0,No,1.0,4,1,8,4,No
+EMP-1036,41,Male,IT,System Admin,Bachelors,66341.0,No,3.0,2,12,18,13,No
+EMP-1037,31,Female,Research & Development,Lab Technician,Bachelors,39227.0,No,4.0,4,18,7,7,No
+EMP-1038,50,Female,IT,System Admin,Masters,92462.0,Yes,,3,7,27,12,No
+EMP-1039,55,Female,Sales,Business Development,Masters,97509.0,No,,2,12,30,4,No
+EMP-1040,42,Male,Research & Development,Lab Technician,Masters,68033.0,No,1.0,3,1,18,12,No
+EMP-1041,51,Female,Research & Development,Research Manager,Bachelors,88133.0,No,3.0,2,22,25,9,No
+EMP-1042,34,Male,IT,Software Engineer,Bachelors,59943.0,No,4.0,4,4,12,5,No
+EMP-1043,44,Female,research & development,Research Scientist,Bachelors,85196.0,Yes,4.0,3,18,21,14,No
+EMP-1044,52,Male,human resources,Recruiter,High School,88694.0,No,2.0,4,15,26,11,Yes
+EMP-1045,56,Female,Finance,Financial Analyst,Bachelors,98428.0,No,2.0,3,3,31,9,Yes
+EMP-1046,52,Male,Human Resources,Recruiter,Bachelors,98339.0,Yes,3.0,3,7,30,7,No
+EMP-1047,35,Male,Sales,Sales Executive,Masters,55803.0,No,2.0,3,6,9,4,No
+EMP-1048,55,Female,Sales,Business Development,Bachelors,115690.0,Yes,4.0,3,15,33,13,No
+EMP-1049,23,Female,IT,System Admin,Bachelors,32107.0,No,3.0,4,15,0,0,No
+EMP-1050,36,Female,Sales,Sales Executive,PhD,58200.0,No,4.0,4,6,11,10,No
+EMP-1051,25,Female,IT,System Admin,Bachelors,30222.0,No,3.0,4,8,3,0,No
+EMP-1052,41,Male,Research & Development,Research Manager,High School,56021.0,No,4.0,4,8,15,4,No
+EMP-1053,30,Female,Finance,Financial Analyst,Bachelors,43215.0,Yes,2.0,2,22,7,2,No
+EMP-1054,39,Male,IT,Data Analyst,Bachelors,64681.0,Yes,4.0,3,1,16,3,No
+EMP-1055,45,Female,Finance,Accountant,Bachelors,,No,2.0,3,26,19,14,No
+EMP-1056,24,Male,Research & Development,Research Scientist,High School,30718.0,No,3.0,3,13,0,0,No
+EMP-1057,49,Male,IT,Software Engineer,Bachelors,93422.0,No,2.0,3,23,27,12,No
+EMP-1058,39,Male,Research & Development,Lab Technician,Bachelors,71895.0,No,3.0,3,24,15,7,No
+EMP-1059,22,Female,Research & Development,Research Scientist,Bachelors,19845.0,Yes,2.0,3,21,0,0,No
+EMP-1060,30,Female,Human Resources,HR Executive,Masters,50115.0,No,2.0,3,13,8,8,No
+EMP-1061,45,Male,IT,Software Engineer,Bachelors,77548.0,No,4.0,4,11,19,4,No
+EMP-1062,40,Male,Finance,Financial Analyst,Masters,68566.0,Yes,2.0,3,4,18,1,Yes
+EMP-1063,39,Male,IT,System Admin,Bachelors,56503.0,Yes,4.0,2,7,13,5,Yes
+EMP-1064,43,Male,Research & Development,Research Scientist,Bachelors,69908.0,Yes,4.0,2,28,18,10,No
+EMP-1065,44,Male,Research & Development,Research Manager,Masters,,Yes,1.0,4,12,18,5,Yes
+EMP-1066,31,Female,IT,Software Engineer,High School,36378.0,No,3.0,4,27,5,5,No
+EMP-1067,54,Male,Sales,Business Development,High School,,Yes,2.0,3,13,28,9,No
+EMP-1068,48,Female,Sales,Sales Manager,Masters,81693.0,Yes,1.0,3,22,24,13,No
+EMP-1069,25,Female,Research & Development,Lab Technician,Bachelors,35910.0,Yes,3.0,4,12,0,0,Yes
+EMP-1070,25,Female,Research & Development,Research Scientist,Masters,37619.0,No,4.0,3,16,2,2,No
+EMP-1071,41,Male,Research & Development,Research Manager,Masters,80261.0,No,1.0,4,6,18,13,No
+EMP-1072,32,Male,Sales,Sales Manager,Bachelors,49586.0,Yes,3.0,4,14,10,8,No
+EMP-1073,24,Male,SALES ,Sales Executive,Bachelors,27450.0,No,3.0,3,19,0,0,No
+EMP-1074,40,Male,Sales,Sales Executive,Bachelors,72123.0,Yes,4.0,3,16,18,7,No
+EMP-1075,45,Female,Finance,Financial Analyst,PhD,86360.0,No,1.0,3,27,22,7,No
+EMP-1076,34,Female,Research & Development,Lab Technician,Masters,46865.0,Yes,3.0,3,26,11,0,No
+EMP-1077,31,Female,Research & Development,Research Scientist,Masters,41505.0,No,3.0,4,4,6,4,No
+EMP-1078,52,Male,Human Resources,Recruiter,Bachelors,91498.0,No,3.0,4,5,26,6,No
+EMP-1079,31,Male,Sales,Business Development,Masters,52684.0,No,4.0,4,9,8,5,No
+EMP-1080,38,Male,Finance,Finance Manager,Bachelors,70013.0,Yes,4.0,3,24,16,4,No
+EMP-1081,47,Male,IT,Software Engineer,Bachelors,82262.0,No,1.0,2,3,25,7,No
+EMP-1082,38,Male,Sales,Sales Manager,Masters,62972.0,No,3.0,2,22,12,2,No
+EMP-1083,43,Male,Research & Development,Research Scientist,High School,73519.0,Yes,3.0,3,10,17,5,Yes
+EMP-1084,31,Female,IT,Data Analyst,PhD,32972.0,No,2.0,3,17,6,6,Yes
+EMP-1085,41,Female,Finance,Finance Manager,Bachelors,68019.0,Yes,3.0,3,19,17,4,Yes
+EMP-1086,25,Male,research & development,Research Manager,Masters,42138.0,Yes,3.0,1,10,3,3,Yes
+EMP-1087,43,Female,Human Resources,HR Manager,Bachelors,68784.0,Yes,3.0,4,12,17,3,Yes
+EMP-1088,45,Female,Sales,Sales Manager,Bachelors,82388.0,No,4.0,3,23,23,7,No
+EMP-1089,30,Female,Finance,Accountant,Bachelors,29833.0,No,1.0,4,7,4,4,No
+EMP-1090,42,Female,SALES ,Business Development,Bachelors,,No,4.0,3,18,19,13,No
+EMP-1091,39,Male,Finance,Accountant,Bachelors,69387.0,Yes,3.0,3,19,17,14,No
+EMP-1092,21,Female,Human Resources,HR Executive,Masters,25208.0,No,3.0,4,15,0,0,Yes
+EMP-1093,27,Male,human resources,HR Executive,High School,40692.0,Yes,4.0,3,7,5,5,No
+EMP-1094,24,Male,Research & Development,Research Manager,High School,34345.0,No,3.0,3,12,0,0,No
+EMP-1095,21,Female,Sales,Sales Executive,High School,31656.0,No,3.0,3,22,0,0,No
+EMP-1096,35,Male,Sales,Sales Executive,Bachelors,54146.0,Yes,3.0,2,29,12,12,No
+EMP-1097,32,Female,Sales,Sales Executive,Masters,37992.0,No,3.0,3,7,6,6,No
+EMP-1098,42,Male,Sales,Sales Executive,Masters,72205.0,No,4.0,4,10,18,9,No
+EMP-1099,42,Male,IT,Software Engineer,Bachelors,74116.0,No,4.0,2,25,20,9,No
+EMP-1100,37,Female,Research & Development,Research Scientist,Bachelors,62621.0,No,1.0,3,24,14,12,No
+EMP-1101,49,Female,Sales,Business Development,Masters,95739.0,No,1.0,4,22,27,5,No
+EMP-1102,34,Male,Finance,Accountant,Bachelors,55909.0,No,3.0,3,28,12,3,No
+EMP-1103,40,Female,Finance,Financial Analyst,Bachelors,66928.0,No,1.0,3,20,18,3,No
+EMP-1104,53,Male,Finance,Accountant,Bachelors,98623.0,Yes,3.0,3,29,28,12,No
+EMP-1105,35,Female,Finance,Accountant,Bachelors,59076.0,No,1.0,3,10,10,5,No
+EMP-1106,32,Male,Sales,Business Development,High School,49714.0,No,3.0,3,25,6,4,No
+EMP-1107,40,Male,Research & Development,Research Manager,Bachelors,69401.0,Yes,1.0,3,23,17,5,Yes
+EMP-1108,50,Male,IT,Data Analyst,Masters,94678.0,Yes,2.0,2,5,26,6,No
+EMP-1109,23,Male,IT,Data Analyst,High School,20157.0,No,3.0,4,18,0,0,No
+EMP-1110,48,Male,Sales,Business Development,Bachelors,86172.0,No,3.0,4,9,24,8,No
+EMP-1111,46,Female,IT,System Admin,Bachelors,90619.0,No,4.0,3,16,24,7,No
+EMP-1112,50,Male,Sales,Sales Executive,High School,82114.0,Yes,4.0,3,7,25,12,No
+EMP-1113,33,Female,Sales,Business Development,Bachelors,43560.0,No,3.0,3,25,10,5,No
+EMP-1114,33,Female,Research & Development,Lab Technician,Masters,59725.0,Yes,1.0,2,27,11,11,Yes
+EMP-1115,22,Male,Human Resources,HR Executive,High School,,No,4.0,4,25,0,0,No
+EMP-1116,57,Male,Human Resources,HR Manager,Masters,105740.0,No,4.0,3,10,32,14,No
+EMP-1117,22,Female,Sales,Sales Executive,Bachelors,26188.0,Yes,4.0,3,5,0,0,No
+EMP-1118,56,Male,IT,System Admin,Masters,113181.0,No,1.0,2,7,33,4,No
+EMP-1119,46,Male,Sales,Sales Manager,Bachelors,84606.0,No,4.0,2,5,23,0,No
+EMP-1120,31,Female,Sales,Sales Executive,Bachelors,56506.0,No,2.0,3,15,9,8,No
+EMP-1121,28,Female,Finance,Accountant,Masters,34014.0,No,4.0,4,19,2,2,No
+EMP-1122,42,Female,Finance,Finance Manager,Bachelors,76074.0,No,4.0,4,10,19,8,No
+EMP-1123,40,Female,IT,System Admin,Masters,64541.0,No,2.0,4,8,14,14,Yes
+EMP-1124,28,Female,IT,System Admin,Bachelors,44787.0,Yes,4.0,4,24,6,6,Yes
+EMP-1125,49,Female,Human Resources,HR Manager,PhD,83865.0,Yes,2.0,4,9,23,7,Yes
+EMP-1126,46,Male,Research & Development,Research Scientist,Masters,84266.0,Yes,4.0,3,11,22,12,No
+EMP-1127,50,Female,Sales,Business Development,PhD,85281.0,No,,3,28,24,9,No
+EMP-1128,37,Female,Research & Development,Lab Technician,Bachelors,54113.0,No,4.0,4,22,14,12,No
+EMP-1129,40,Male,Research & Development,Lab Technician,Bachelors,68399.0,No,1.0,3,2,18,2,No
+EMP-1130,36,Male,Sales,Sales Manager,Masters,62953.0,No,4.0,3,3,13,0,No
+EMP-1131,27,Male,IT,System Admin,Masters,38800.0,No,3.0,3,13,3,3,No
+EMP-1132,36,Male,Research & Development,Research Manager,PhD,62048.0,No,3.0,3,11,13,11,No
+EMP-1133,47,Male,Sales,Sales Executive,Bachelors,88251.0,No,2.0,3,28,24,11,No
+EMP-1134,43,Male,Sales,Sales Executive,Masters,85752.0,No,4.0,3,10,20,7,No
+EMP-1135,44,Female,IT ,System Admin,Bachelors,74797.0,No,2.0,3,27,19,6,No
+EMP-1136,29,Male,Sales,Sales Manager,Bachelors,36024.0,Yes,3.0,4,15,5,5,No
+EMP-1137,55,Male,IT,Data Analyst,Bachelors,111892.0,No,2.0,3,6,32,4,No
+EMP-1138,40,Male,RESEARCH & DEVELOPMENT ,Lab Technician,Bachelors,66393.0,Yes,4.0,4,1,17,9,No
+EMP-1139,57,Male,Research & Development,Research Scientist,Masters,118886.0,Yes,1.0,3,14,34,6,No
+EMP-1140,37,Female,Human Resources,HR Manager,Bachelors,59638.0,No,2.0,3,18,15,9,No
+EMP-1141,51,Male,IT,Software Engineer,Masters,99629.0,No,2.0,3,24,26,3,No
+EMP-1142,28,Male,Research & Development,Research Scientist,Bachelors,39581.0,No,,3,11,6,6,No
+EMP-1143,35,Female,Human Resources,HR Manager,Bachelors,48508.0,No,2.0,3,8,10,10,No
+EMP-1144,51,Female,Research & Development,Lab Technician,Bachelors,94359.0,No,3.0,4,22,28,9,No
+EMP-1145,50,Female,Sales,Business Development,Bachelors,85607.0,Yes,4.0,4,3,26,13,Yes
+EMP-1146,40,Male,IT,System Admin,Bachelors,66681.0,No,4.0,4,14,14,1,No
+EMP-1147,32,Female,IT,Data Analyst,Masters,43692.0,No,3.0,3,2,6,6,No
+EMP-1148,37,Female,Human Resources,HR Executive,PhD,61827.0,No,1.0,3,29,14,8,No
+EMP-1149,50,Female,IT,Software Engineer,Bachelors,97922.0,No,3.0,3,16,28,4,No
+EMP-1150,49,Male,IT,Software Engineer,Bachelors,88736.0,No,2.0,2,6,25,10,No
+EMP-1151,39,Male,IT,Software Engineer,Bachelors,57319.0,Yes,4.0,3,1,14,0,Yes
+EMP-1152,31,Female,it,Software Engineer,Masters,43078.0,No,2.0,3,14,8,6,No
+EMP-1153,54,Male,IT,System Admin,Bachelors,105841.0,No,3.0,3,10,30,9,No
+EMP-1154,27,Male,IT,Data Analyst,High School,25637.0,No,3.0,2,6,3,3,Yes
+EMP-1155,54,Male,Human Resources,Recruiter,Bachelors,103377.0,Yes,4.0,2,9,29,3,Yes
+EMP-1156,40,Male,IT,Software Engineer,PhD,72041.0,No,1.0,3,7,16,8,Yes
+EMP-1157,44,Male,Sales,Sales Executive,Bachelors,76664.0,No,3.0,3,25,22,5,No
+EMP-1158,30,Female,FINANCE ,Accountant,Bachelors,52360.0,Yes,1.0,3,2,8,8,No
+EMP-1159,52,Female,IT,Software Engineer,PhD,105199.0,No,,3,11,30,2,No
+EMP-1160,35,Female,Sales,Sales Manager,Masters,59906.0,Yes,4.0,2,14,11,5,No
+EMP-1161,57,Female,IT,Software Engineer,Masters,123734.0,No,3.0,3,5,35,12,No
+EMP-1162,40,Male,sales,Sales Manager,Bachelors,62485.0,No,3.0,3,9,15,9,No
+EMP-1163,23,Female,Research & Development,Research Scientist,PhD,29590.0,No,4.0,4,7,0,0,No
+EMP-1164,57,Female,IT,Data Analyst,Masters,100700.0,No,3.0,4,25,31,4,No
+EMP-1165,28,Male,Sales,Business Development,Masters,43780.0,Yes,3.0,3,14,4,1,No
+EMP-1166,43,Male,IT,Software Engineer,Masters,75940.0,No,,3,27,18,9,No
+EMP-1167,31,Male,IT,Data Analyst,Masters,37921.0,No,3.0,4,16,5,5,No
+EMP-1168,28,Male,Research & Development,Research Manager,Bachelors,33523.0,Yes,1.0,3,22,4,1,No
+EMP-1169,49,Female,Sales,Sales Executive,Bachelors,100443.0,No,4.0,4,16,27,6,No
+EMP-1170,50,Male,Research & Development,Research Scientist,Masters,98260.0,No,3.0,3,7,27,1,No
+EMP-1171,30,Male,Human Resources,HR Executive,Bachelors,42614.0,Yes,1.0,3,10,7,7,Yes
+EMP-1172,48,Male,Finance,Financial Analyst,Bachelors,90895.0,Yes,4.0,4,21,26,5,No
+EMP-1173,56,Male,Human Resources,HR Manager,Bachelors,107656.0,Yes,3.0,3,6,33,4,No
+EMP-1174,33,Male,Sales,Business Development,Masters,57582.0,No,1.0,3,17,10,3,No
+EMP-1175,52,Male,Human Resources,HR Manager,Bachelors,98978.0,No,3.0,3,1,30,6,No
+EMP-1176,56,Female,Research & Development,Lab Technician,Masters,119167.0,No,4.0,3,2,34,7,No
+EMP-1177,57,Female,IT,Software Engineer,Masters,114850.0,No,4.0,4,27,33,3,Yes
+EMP-1178,46,Female,Sales,Sales Executive,Bachelors,86603.0,No,4.0,3,14,22,0,No
+EMP-1179,42,Male,IT,Software Engineer,Bachelors,78146.0,No,4.0,3,4,20,0,No
+EMP-1180,24,Male,Research & Development,Research Scientist,Bachelors,25934.0,Yes,1.0,4,27,0,0,No
+EMP-1181,51,Female,Finance,Accountant,Bachelors,98965.0,No,3.0,3,9,28,10,No
+EMP-1182,38,Female,Research & Development,Research Scientist,Bachelors,64881.0,No,4.0,3,23,14,0,Yes
+EMP-1183,44,Female,HUMAN RESOURCES ,HR Executive,High School,82347.0,No,3.0,3,6,21,4,Yes
+EMP-1184,43,Female,Finance,Finance Manager,PhD,74066.0,No,3.0,4,17,17,3,No
+EMP-1185,42,Male,Sales,Business Development,High School,71621.0,No,3.0,3,21,20,12,No
+EMP-1186,22,Female,Finance,Finance Manager,Masters,22714.0,No,3.0,3,11,0,0,No
+EMP-1187,51,Male,IT,System Admin,Bachelors,96721.0,Yes,4.0,4,28,25,8,No
+EMP-1188,31,Male,Sales,Sales Executive,Masters,47626.0,No,3.0,4,29,5,5,No
+EMP-1189,48,Male,Research & Development,Research Manager,Bachelors,88114.0,Yes,3.0,4,4,22,2,No
+EMP-1190,52,Female,IT,Software Engineer,Masters,108108.0,No,4.0,3,21,30,13,No
+EMP-1191,25,Female,Sales,Business Development,Masters,20656.0,Yes,3.0,3,27,1,1,No
+EMP-1192,30,Female,Human Resources,HR Manager,Masters,52526.0,Yes,2.0,3,9,8,8,No
+EMP-1193,44,Male,Research & Development,Research Manager,Bachelors,80294.0,No,3.0,4,28,20,7,No
+EMP-1194,55,Male,Human Resources,Recruiter,Masters,107770.0,No,4.0,4,16,29,5,No
+EMP-1195,43,Female,Sales,Sales Executive,Bachelors,69730.0,Yes,4.0,2,3,17,11,No
+EMP-1196,37,Male,IT,System Admin,High School,,No,4.0,3,4,12,12,No
+EMP-1197,21,Female,Finance,Financial Analyst,Bachelors,21096.0,No,4.0,3,24,0,0,No
+EMP-1198,51,Male,Finance,Accountant,Bachelors,83503.0,Yes,2.0,4,3,25,12,Yes
+EMP-1199,51,Male,IT,Software Engineer,Bachelors,102425.0,No,4.0,3,13,28,0,Yes
+EMP-1200,54,Male,Sales,Business Development,Masters,105003.0,No,,3,19,29,7,No
+EMP-1201,29,Male,IT,Software Engineer,Bachelors,52930.0,No,2.0,2,29,7,7,Yes
+EMP-1202,42,Male,Sales,Sales Executive,Bachelors,65378.0,No,1.0,3,25,17,9,No
+EMP-1203,33,Male,Sales,Sales Executive,High School,47755.0,No,4.0,2,21,10,2,No
+EMP-1204,45,Male,Research & Development,Research Scientist,Masters,75028.0,No,4.0,4,26,21,7,No
+EMP-1205,38,Female,Research & Development,Research Scientist,Bachelors,58487.0,Yes,4.0,4,1,16,11,No
+EMP-1206,32,Male,IT,Software Engineer,Bachelors,51603.0,Yes,4.0,3,23,10,3,No
+EMP-1207,37,Male,IT,Data Analyst,Masters,56645.0,No,3.0,3,23,13,7,Yes
+EMP-1208,35,Female,Research & Development,Research Manager,Bachelors,47332.0,No,3.0,4,6,10,10,No
+EMP-1209,35,Female,Sales,Sales Manager,Bachelors,50510.0,No,3.0,3,22,9,0,No
+EMP-1210,35,Female,finance,Accountant,Bachelors,49583.0,Yes,1.0,3,3,10,2,No
+EMP-1211,33,Female,research & development,Research Scientist,Masters,51223.0,Yes,4.0,4,3,10,5,No
+EMP-1212,37,Male,Research & Development,Research Manager,Masters,46329.0,No,3.0,4,16,11,11,No
+EMP-1213,52,Male,Sales,Sales Manager,Bachelors,91189.0,No,3.0,4,10,27,14,No
+EMP-1214,29,Female,IT,System Admin,Bachelors,34738.0,Yes,3.0,3,27,5,5,No
+EMP-1215,40,Male,IT,Data Analyst,Bachelors,70861.0,No,3.0,3,25,17,1,No
+EMP-1216,46,Female,Sales,Sales Executive,Masters,77782.0,No,2.0,2,17,23,10,Yes
+EMP-1217,47,Male,Sales,Business Development,Masters,85675.0,No,2.0,3,7,24,0,No
+EMP-1218,41,Male,IT,System Admin,Bachelors,62252.0,No,2.0,4,13,15,14,No
+EMP-1219,38,Male,Human Resources,HR Executive,Bachelors,60050.0,No,2.0,3,28,16,9,No
+EMP-1220,33,Male,Sales,Business Development,Masters,49710.0,No,4.0,4,11,7,2,No
+EMP-1221,36,Male,Finance,Financial Analyst,Masters,54171.0,No,,3,10,11,3,No
+EMP-1222,29,Female,Sales,Sales Manager,Masters,38106.0,No,2.0,3,7,7,7,No
+EMP-1223,32,Male,Research & Development,Lab Technician,Masters,43506.0,No,3.0,4,24,7,4,No
+EMP-1224,39,Male,Finance,Financial Analyst,Masters,73130.0,No,3.0,3,6,17,2,No
+EMP-1225,27,Male,Research & Development,Research Scientist,High School,29136.0,No,2.0,3,24,1,1,Yes
+EMP-1226,55,Male,Human Resources,Recruiter,Bachelors,107599.0,No,4.0,3,1,32,9,No
+EMP-1227,38,Male,Research & Development,Lab Technician,High School,67118.0,No,4.0,2,17,14,10,No
+EMP-1228,36,Female,Sales,Sales Executive,Masters,66458.0,No,2.0,3,25,13,1,No
+EMP-1229,24,Male,Finance,Finance Manager,High School,35755.0,Yes,2.0,3,12,0,0,No
+EMP-1230,45,Female,Research & Development,Research Manager,Bachelors,83874.0,Yes,4.0,3,4,23,6,No
+EMP-1231,52,Male,Finance,Accountant,Bachelors,,No,4.0,4,3,29,8,No
+EMP-1232,33,Male,sales,Sales Executive,Bachelors,45154.0,No,3.0,3,6,7,7,No
+EMP-1233,37,Female,sales,Sales Manager,Masters,55836.0,No,1.0,2,26,12,1,No
+EMP-1234,57,Male,Sales,Business Development,Bachelors,114232.0,No,3.0,3,28,33,6,No
+EMP-1235,26,Male,Human Resources,Recruiter,Bachelors,36450.0,No,3.0,2,16,3,3,No
+EMP-1236,39,Female,Research & Development,Research Scientist,Masters,63172.0,No,2.0,3,13,17,10,No
+EMP-1237,33,Male,IT,System Admin,High School,53221.0,Yes,3.0,3,28,8,6,No
+EMP-1238,46,Female,Research & Development,Lab Technician,Masters,77288.0,No,3.0,3,9,20,2,No
+EMP-1239,34,Female,Finance,Finance Manager,Masters,53002.0,No,2.0,4,26,10,10,No
+EMP-1240,51,Female,Sales,Sales Executive,Masters,101643.0,Yes,4.0,4,11,29,6,No
+EMP-1241,24,Male,IT,Software Engineer,Masters,30632.0,No,4.0,4,20,0,0,No
+EMP-1242,28,Male,IT,Data Analyst,Bachelors,25347.0,No,2.0,3,25,2,2,Yes
+EMP-1243,45,Female,IT,Data Analyst,Bachelors,82303.0,Yes,4.0,3,21,22,0,Yes
+EMP-1244,33,Male,IT,System Admin,High School,52453.0,Yes,,4,13,10,4,No
+EMP-1245,52,Female,IT,System Admin,Bachelors,107461.0,No,4.0,3,23,30,14,No
+EMP-1246,48,Male,Human Resources,HR Executive,High School,84771.0,No,2.0,4,19,22,1,No
+EMP-1247,50,Female,Sales,Sales Manager,Bachelors,93054.0,Yes,1.0,1,3,27,8,No
+EMP-1248,23,Male,Sales,Sales Manager,Masters,25471.0,Yes,3.0,1,12,0,0,Yes
+EMP-1249,48,Female,Finance,Financial Analyst,Bachelors,92963.0,No,3.0,4,19,24,6,No
+EMP-1250,23,Male,Human Resources,Recruiter,Bachelors,33107.0,No,4.0,4,8,0,0,No
+EMP-1251,54,Female,IT,Data Analyst,Bachelors,103143.0,No,3.0,4,14,31,3,No
+EMP-1252,36,Male,Research & Development,Research Scientist,Bachelors,58292.0,Yes,2.0,4,22,14,1,No
+EMP-1253,42,Female,Sales,Sales Executive,PhD,76153.0,No,3.0,2,9,20,4,No
+EMP-1254,52,Male,Sales,Business Development,Bachelors,105118.0,No,3.0,3,25,30,3,No
+EMP-1255,28,Male,IT,System Admin,Masters,40839.0,No,2.0,4,24,4,4,No
+EMP-1256,28,Female,Research & Development,Lab Technician,Bachelors,37434.0,No,3.0,3,17,5,5,No
+EMP-1257,26,Male,Sales,Business Development,High School,31399.0,No,4.0,3,6,3,0,No
+EMP-1258,34,Male,Research & Development,Research Scientist,Bachelors,50600.0,No,4.0,3,4,10,10,No
+EMP-1259,52,Male,Sales,Sales Manager,Masters,107385.0,No,4.0,2,4,30,7,No
+EMP-1260,55,Male,Human Resources,HR Executive,High School,105974.0,No,2.0,3,19,33,2,No
+EMP-1261,30,Female,Sales,Sales Manager,High School,30654.0,No,4.0,3,12,4,4,No
+EMP-1262,23,Male,IT,System Admin,Bachelors,29615.0,No,3.0,4,25,0,0,No
+EMP-1263,32,Male,Research & Development,Lab Technician,Masters,41321.0,No,3.0,3,2,9,3,No
+EMP-1264,51,Female,Research & Development,Lab Technician,Masters,97233.0,Yes,3.0,3,17,28,8,No
+EMP-1265,49,Male,Sales,Sales Executive,Bachelors,101767.0,No,,3,15,26,6,No
+EMP-1266,25,Female,Sales,Sales Executive,Bachelors,33783.0,Yes,4.0,3,10,0,0,No
+EMP-1267,45,Male,Research & Development,Lab Technician,Masters,68642.0,No,4.0,2,3,19,9,No
+EMP-1268,51,Female,Research & Development,Research Manager,Masters,91822.0,Yes,4.0,3,29,26,2,Yes
+EMP-1269,41,Male,Human Resources,Recruiter,Masters,65722.0,No,4.0,2,20,19,0,No
+EMP-1270,40,Female,Research & Development,Research Scientist,Masters,66450.0,No,4.0,3,4,18,4,No
+EMP-1271,42,Female,it,System Admin,Masters,68553.0,No,3.0,3,22,19,2,No
+EMP-1272,24,Female,IT,Software Engineer,Bachelors,23463.0,No,2.0,3,1,0,0,No
+EMP-1273,33,Male,IT,System Admin,Masters,53684.0,No,3.0,2,1,10,7,No
+EMP-1274,40,Female,Sales,Sales Manager,Masters,72576.0,No,1.0,3,18,16,10,No
+EMP-1275,33,Male,Research & Development,Research Scientist,High School,43233.0,No,3.0,3,4,8,8,No
+EMP-1276,37,Female,Sales,Sales Executive,High School,56264.0,Yes,3.0,2,23,15,3,No
+EMP-1277,56,Female,Sales,Sales Manager,PhD,,No,3.0,4,22,32,4,No
+EMP-1278,53,Female,Finance,Accountant,Bachelors,96527.0,No,4.0,2,15,28,4,No
+EMP-1279,21,Male,Sales,Business Development,Masters,25440.0,Yes,4.0,4,27,0,0,Yes
+EMP-1280,35,Male,Research & Development,Research Manager,Bachelors,58550.0,No,,1,25,11,3,No
+EMP-1281,33,Female,Human Resources,HR Executive,Bachelors,54250.0,No,3.0,4,23,10,3,No
+EMP-1282,37,Female,IT,System Admin,High School,61456.0,No,3.0,1,28,14,3,No
+EMP-1283,44,Female,Research & Development,Research Scientist,Bachelors,81289.0,No,3.0,4,21,21,3,No
+EMP-1284,28,Female,sales,Sales Manager,Bachelors,,No,4.0,3,22,3,3,No
+EMP-1285,47,Female,research & development,Research Scientist,Bachelors,83852.0,Yes,3.0,4,10,24,1,No
+EMP-1286,43,Female,Research & Development,Lab Technician,Masters,70386.0,Yes,,3,25,17,1,Yes
+EMP-1287,28,Female,Sales,Business Development,PhD,46296.0,No,4.0,2,17,6,6,No
+EMP-1288,28,Female,Research & Development,Lab Technician,Bachelors,36358.0,Yes,4.0,4,27,3,1,No
+EMP-1289,46,Male,Sales,Business Development,Bachelors,79626.0,Yes,1.0,2,25,23,5,No
+EMP-1290,33,Female,Sales,Sales Executive,Bachelors,51447.0,No,4.0,4,22,11,1,No
+EMP-1291,57,Male,Research & Development,Research Manager,Bachelors,101364.0,No,3.0,2,12,33,4,No
+EMP-1292,48,Female,Sales,Sales Executive,Bachelors,87295.0,No,2.0,3,20,25,3,No
+EMP-1293,45,Male,Research & Development,Research Scientist,High School,86988.0,No,1.0,4,12,23,11,No
+EMP-1294,36,Male,IT,Data Analyst,High School,50348.0,No,3.0,3,16,10,6,No
+EMP-1295,22,Female,IT,Data Analyst,High School,33017.0,No,3.0,3,5,0,0,No
+EMP-1296,38,Male,Sales,Sales Manager,Bachelors,60684.0,No,,4,29,12,6,No
+EMP-1297,37,Male,Sales,Sales Manager,Masters,68018.0,No,3.0,4,16,15,12,Yes
+EMP-1298,50,Female,Sales,Business Development,Bachelors,89312.0,No,,4,17,24,5,No
+EMP-1299,33,Female,Human Resources,Recruiter,Masters,46282.0,No,2.0,3,23,11,9,Yes
+EMP-1300,52,Female,IT ,System Admin,Masters,,Yes,1.0,3,29,30,4,No
+EMP-1301,49,Male,Sales,Sales Executive,PhD,87150.0,No,4.0,3,15,23,0,No
+EMP-1302,50,Female,Finance,Finance Manager,Masters,95995.0,No,1.0,3,13,28,11,No
+EMP-1303,38,Male,Sales,Business Development,Bachelors,65844.0,No,4.0,4,8,15,14,No
+EMP-1304,33,Female,Research & Development,Research Manager,Bachelors,63231.0,No,3.0,3,27,11,2,No
+EMP-1305,41,Female,IT,Data Analyst,Bachelors,77009.0,No,2.0,3,21,16,8,No
+EMP-1306,50,Male,IT,System Admin,Masters,105285.0,Yes,2.0,3,2,28,14,Yes
+EMP-1307,41,Male,IT,Software Engineer,Masters,70117.0,Yes,1.0,3,8,16,13,Yes
+EMP-1308,37,Male,IT,Data Analyst,Masters,55838.0,No,2.0,4,10,15,0,No
+EMP-1309,39,Female,Research & Development,Research Scientist,Bachelors,64947.0,No,1.0,3,7,17,4,Yes
+EMP-1310,35,Female,IT,System Admin,Masters,49180.0,No,3.0,3,10,9,1,No
+EMP-1311,29,Female,sales,Sales Manager,High School,39697.0,No,2.0,4,25,6,3,Yes
+EMP-1312,30,Male,Finance,Accountant,High School,44504.0,Yes,3.0,3,4,7,7,No
+EMP-1313,51,Male,Research & Development,Research Manager,Masters,95568.0,No,3.0,2,11,27,13,No
+EMP-1314,43,Male,IT ,Software Engineer,Bachelors,64196.0,Yes,2.0,2,9,17,10,No
+EMP-1315,50,Male,Research & Development,Research Scientist,PhD,89625.0,No,1.0,2,4,24,0,No
+EMP-1316,53,Female,Human Resources,HR Executive,High School,100983.0,No,1.0,3,3,30,2,No
+EMP-1317,29,Male,Research & Development,Research Manager,Masters,35220.0,No,1.0,4,11,3,3,Yes
+EMP-1318,21,Male,IT,System Admin,Bachelors,28213.0,No,4.0,3,3,0,0,No
+EMP-1319,55,Female,Sales,Sales Executive,Masters,94558.0,No,2.0,3,26,29,9,No
+EMP-1320,31,Female,Sales,Sales Manager,Masters,56820.0,No,4.0,4,18,9,9,No
+EMP-1321,54,Male,Sales,Sales Manager,Masters,,No,3.0,4,26,31,2,No
+EMP-1322,36,Male,Sales,Business Development,Bachelors,53829.0,No,3.0,3,19,13,3,No
+EMP-1323,29,Male,IT,System Admin,Masters,40093.0,No,3.0,3,14,4,1,No
+EMP-1324,52,Male,Sales,Business Development,Bachelors,95841.0,No,4.0,2,24,26,2,No
+EMP-1325,35,Male,Finance,Finance Manager,High School,45660.0,No,2.0,1,11,9,8,No
+EMP-1326,32,Male,research & development,Research Manager,Bachelors,45603.0,No,1.0,2,24,9,2,No
+EMP-1327,53,Female,Sales,Sales Manager,Masters,111011.0,No,3.0,3,2,31,10,No
+EMP-1328,34,Female,IT,System Admin,Bachelors,63187.0,Yes,2.0,3,27,12,4,No
+EMP-1329,28,Female,Human Resources,HR Executive,Masters,37678.0,Yes,3.0,2,2,6,1,No
+EMP-1330,28,Female,Research & Development,Research Scientist,Masters,41197.0,Yes,3.0,3,2,2,2,No
+EMP-1331,47,Male,RESEARCH & DEVELOPMENT ,Lab Technician,Bachelors,75412.0,Yes,3.0,3,10,22,11,No
+EMP-1332,32,Male,IT,Software Engineer,Masters,49735.0,Yes,3.0,3,23,9,9,Yes
+EMP-1333,21,Male,Sales,Sales Manager,High School,27164.0,No,3.0,3,15,0,0,No
+EMP-1334,31,Male,finance,Financial Analyst,Masters,47538.0,Yes,4.0,3,22,6,6,Yes
+EMP-1335,51,Female,Finance,Accountant,Bachelors,104852.0,No,4.0,3,12,27,6,No
+EMP-1336,37,Male,Human Resources,Recruiter,Bachelors,51106.0,Yes,3.0,3,11,12,11,No
+EMP-1337,53,Male,Sales,Sales Executive,Bachelors,104126.0,No,,2,17,31,2,No
+EMP-1338,52,Male,IT,Software Engineer,Bachelors,94193.0,No,4.0,3,18,26,4,No
+EMP-1339,49,Male,Sales,Sales Manager,Bachelors,81113.0,No,3.0,4,14,25,0,No
+EMP-1340,41,Female,Sales,Sales Executive,Bachelors,65344.0,No,3.0,4,17,16,9,No
+EMP-1341,41,Male,Sales,Sales Manager,Bachelors,66114.0,No,4.0,3,15,15,9,No
+EMP-1342,43,Female,Research & Development,Research Manager,Bachelors,79658.0,No,3.0,4,12,19,9,No
+EMP-1343,26,Male,IT,System Admin,Bachelors,28230.0,Yes,1.0,3,27,3,3,No
+EMP-1344,42,Male,IT,System Admin,Masters,67781.0,No,4.0,2,16,17,0,No
+EMP-1345,57,Male,IT,Software Engineer,Bachelors,106382.0,No,1.0,4,23,34,4,No
+EMP-1346,28,Female,Research & Development,Lab Technician,Masters,36450.0,No,4.0,2,6,6,6,No
+EMP-1347,55,Male,Research & Development,Research Manager,Masters,104937.0,No,4.0,3,2,32,9,No
+EMP-1348,31,Male,Research & Development,Lab Technician,Masters,54852.0,No,4.0,3,2,8,8,No
+EMP-1349,44,Male,Finance,Financial Analyst,Masters,79743.0,No,1.0,3,16,19,0,No
+EMP-1350,41,Female,Sales,Business Development,Bachelors,75110.0,No,,3,2,19,0,No
+EMP-1351,22,Female,IT,System Admin,Masters,35546.0,No,3.0,3,8,0,0,No
+EMP-1352,39,Male,Research & Development,Lab Technician,High School,59441.0,Yes,2.0,3,7,13,3,Yes
+EMP-1353,48,Female,Research & Development,Research Manager,Masters,83499.0,No,1.0,3,1,24,1,No
+EMP-1354,37,Male,IT,Data Analyst,Masters,55933.0,No,3.0,3,4,14,8,No
+EMP-1355,26,Male,Research & Development,Lab Technician,Bachelors,41403.0,Yes,3.0,4,11,4,4,Yes
+EMP-1356,39,Female,IT,System Admin,Masters,66187.0,Yes,1.0,4,20,16,8,No
+EMP-1357,48,Male,Finance,Accountant,High School,93609.0,No,3.0,3,7,24,12,No
+EMP-1358,22,Male,Research & Development,Research Manager,Bachelors,25768.0,No,4.0,3,18,0,0,No
+EMP-1359,57,Female,Sales,Sales Executive,High School,111885.0,Yes,4.0,4,4,32,1,No
+EMP-1360,24,Female,Human Resources,HR Manager,Masters,32140.0,No,4.0,3,17,2,2,No
+EMP-1361,42,Female,Finance,Financial Analyst,Masters,67789.0,Yes,3.0,3,29,17,8,Yes
+EMP-1362,46,Female,Sales,Sales Executive,Masters,87587.0,No,4.0,3,29,24,14,No
+EMP-1363,56,Male,Human Resources,HR Manager,High School,113149.0,No,4.0,4,11,32,5,No
+EMP-1364,33,Male,human resources,HR Executive,Bachelors,58273.0,No,2.0,3,11,9,7,No
+EMP-1365,52,Male,IT,Software Engineer,Masters,101926.0,No,2.0,3,20,30,9,No
+EMP-1366,37,Male,Sales,Sales Manager,Bachelors,63706.0,No,3.0,3,11,14,12,No
+EMP-1367,56,Male,IT,Software Engineer,Masters,115296.0,No,3.0,3,15,32,14,No
+EMP-1368,39,Male,Finance,Finance Manager,High School,65898.0,Yes,3.0,3,14,14,12,No
+EMP-1369,55,Male,Sales,Business Development,Bachelors,112085.0,No,3.0,3,17,30,3,No
+EMP-1370,48,Male,Sales,Sales Manager,Bachelors,82566.0,No,4.0,3,2,22,1,No
+EMP-1371,21,Female,Finance,Financial Analyst,Masters,22288.0,No,3.0,2,18,0,0,No
+EMP-1372,38,Male,Sales,Sales Executive,Bachelors,64698.0,No,1.0,3,16,12,8,No
+EMP-1373,53,Male,IT,Software Engineer,Bachelors,106914.0,Yes,4.0,4,12,31,0,No
+EMP-1374,32,Male,Research & Development,Research Scientist,Bachelors,55093.0,Yes,2.0,4,10,10,10,Yes
+EMP-1375,28,Male,Sales,Sales Executive,Bachelors,45337.0,Yes,4.0,3,28,6,6,No
+EMP-1376,44,Male,IT,System Admin,Bachelors,79845.0,No,1.0,2,16,21,10,No
+EMP-1377,36,Female,Research & Development,Research Manager,Bachelors,63757.0,No,4.0,2,3,13,13,No
+EMP-1378,24,Female,Research & Development,Lab Technician,Masters,23839.0,No,1.0,3,8,0,0,No
+EMP-1379,47,Female,Research & Development,Research Scientist,Bachelors,81158.0,No,2.0,3,27,22,2,No
+EMP-1380,29,Male,Human Resources,HR Executive,Masters,42695.0,No,1.0,3,22,4,1,No
+EMP-1381,36,Male,Sales,Sales Manager,Masters,67185.0,No,4.0,3,22,14,13,No
+EMP-1382,32,Male,Research & Development,Research Scientist,Bachelors,54539.0,Yes,4.0,3,25,8,8,No
+EMP-1383,51,Male,Finance,Accountant,High School,94036.0,No,3.0,4,24,28,5,No
+EMP-1384,44,Female,Sales,Sales Executive,Masters,73309.0,Yes,4.0,2,2,21,12,No
+EMP-1385,34,Female,Human Resources,HR Executive,High School,50544.0,Yes,3.0,3,22,12,9,No
+EMP-1386,45,Male,Research & Development,Research Scientist,Bachelors,,No,3.0,2,1,22,1,No
+EMP-1387,54,Male,IT,Data Analyst,High School,101581.0,No,4.0,4,29,32,9,No
+EMP-1388,23,Female,sales,Sales Executive,Masters,22044.0,No,2.0,4,14,0,0,Yes
+EMP-1389,44,Female,Finance,Financial Analyst,Bachelors,73474.0,No,3.0,3,25,19,3,No
+EMP-1390,29,Female,Research & Development,Research Scientist,PhD,36725.0,No,4.0,2,4,5,5,No
+EMP-1391,46,Female,Sales,Business Development,Masters,78922.0,No,4.0,3,4,21,8,No
+EMP-1392,40,Female,Sales,Business Development,Bachelors,64765.0,No,4.0,3,9,15,8,No
+EMP-1393,30,Female,Sales,Business Development,Bachelors,35358.0,No,4.0,3,3,4,4,No
+EMP-1394,39,Female,Research & Development,Research Manager,Bachelors,66248.0,No,1.0,3,5,16,12,Yes
+EMP-1395,23,Male,Research & Development,Lab Technician,Bachelors,25750.0,Yes,4.0,2,1,0,0,No
+EMP-1396,44,Male,IT,Data Analyst,Bachelors,86831.0,No,3.0,4,22,21,6,No
+EMP-1397,25,Female,RESEARCH & DEVELOPMENT ,Research Scientist,Bachelors,,No,4.0,3,19,0,0,No
+EMP-1398,23,Male,Sales,Business Development,Bachelors,31956.0,No,3.0,3,1,1,0,Yes
+EMP-1399,47,Female,Human Resources,HR Manager,Bachelors,80426.0,No,3.0,3,10,22,11,No
+EMP-1400,36,Male,IT,Software Engineer,Bachelors,59328.0,No,,4,22,13,3,No
+EMP-1401,35,Female,Sales,Sales Executive,PhD,59288.0,Yes,2.0,3,12,10,4,Yes
+EMP-1402,55,Male,Sales,Sales Manager,Bachelors,107794.0,No,1.0,4,10,33,7,No
+EMP-1403,32,Female,Sales,Business Development,PhD,44985.0,No,4.0,3,2,6,6,No
+EMP-1404,46,Male,IT,Software Engineer,Bachelors,80069.0,Yes,4.0,4,16,23,1,No
+EMP-1405,54,Male,Human Resources,Recruiter,Bachelors,90178.0,No,1.0,4,8,29,11,No
+EMP-1406,43,Female,Research & Development,Research Manager,Bachelors,81206.0,No,4.0,3,14,20,4,No
+EMP-1407,51,Female,IT,System Admin,Bachelors,86687.0,Yes,3.0,4,29,25,5,No
+EMP-1408,40,Female,IT,Software Engineer,Bachelors,68328.0,No,3.0,3,15,15,4,No
+EMP-1409,32,Male,Human Resources,Recruiter,Masters,47351.0,No,2.0,3,16,7,7,No
+EMP-1410,43,Male,IT,Software Engineer,PhD,69600.0,No,4.0,2,11,20,12,No
+EMP-1411,24,Male,sales,Business Development,High School,32188.0,No,,3,12,1,1,No
+EMP-1412,43,Male,Sales,Sales Executive,Bachelors,75678.0,No,3.0,4,2,21,9,No
+EMP-1413,21,Female,Sales,Business Development,Bachelors,32101.0,Yes,3.0,4,4,0,0,No
+EMP-1414,45,Female,Sales,Sales Manager,Bachelors,86410.0,No,1.0,3,3,23,13,No
+EMP-1415,22,Male,Research & Development,Research Manager,Bachelors,23726.0,No,3.0,3,9,0,0,No
+EMP-1416,50,Female,Finance,Finance Manager,Bachelors,95027.0,No,2.0,3,18,27,13,No
+EMP-1417,23,Female,Sales,Sales Executive,Bachelors,24234.0,No,2.0,3,19,0,0,No
+EMP-1418,41,Female,Sales,Sales Executive,Bachelors,71368.0,No,3.0,3,7,16,11,No
+EMP-1419,45,Female,Research & Development,Research Manager,Bachelors,81376.0,No,4.0,4,4,21,12,No
+EMP-1420,40,Male,Finance,Financial Analyst,High School,68818.0,Yes,3.0,3,6,16,2,No
+EMP-1421,42,Female,Research & Development,Lab Technician,Bachelors,76772.0,No,2.0,3,19,17,9,No
+EMP-1422,41,Female,Research & Development,Research Scientist,PhD,67198.0,Yes,3.0,4,1,18,8,No
+EMP-1423,53,Female,Sales,Sales Manager,Bachelors,107242.0,No,4.0,3,16,28,12,No
+EMP-1424,35,Male,Sales,Business Development,Masters,58853.0,Yes,4.0,2,11,11,11,No
+EMP-1425,35,Female,Finance,Accountant,Masters,56484.0,No,4.0,3,22,12,8,No
+EMP-1426,45,Male,Finance,Finance Manager,PhD,75188.0,No,3.0,2,4,20,9,No
+EMP-1427,41,Male,Sales,Sales Executive,Masters,69799.0,No,4.0,4,18,15,1,No
+EMP-1428,44,Female,Finance,Accountant,Masters,74950.0,No,1.0,3,23,18,13,No
+EMP-1429,25,Female,Human Resources,HR Executive,Masters,22378.0,No,2.0,3,26,0,0,No
+EMP-1430,26,Male,IT,Software Engineer,High School,31612.0,No,3.0,3,29,3,3,No
+EMP-1431,43,Male,Research & Development,Lab Technician,Bachelors,73587.0,No,3.0,2,28,18,3,No
+EMP-1432,24,Male,Research & Development,Research Manager,PhD,24689.0,No,4.0,4,29,0,0,No
+EMP-1433,47,Male,Research & Development,Research Manager,Masters,90542.0,No,4.0,4,5,23,2,No
+EMP-1434,38,Female,Human Resources,Recruiter,PhD,52047.0,No,1.0,4,22,12,12,No
+EMP-1435,41,Male,Sales,Sales Executive,Masters,68557.0,No,2.0,3,6,17,6,No
+EMP-1436,48,Female,Sales,Sales Manager,Masters,93192.0,No,3.0,3,25,24,11,No
+EMP-1437,55,Female,Research & Development,Research Manager,Masters,,No,2.0,2,28,30,2,No
+EMP-1438,42,Male,IT,Data Analyst,Masters,67577.0,No,3.0,3,2,18,6,No
+EMP-1439,43,Female,SALES ,Sales Executive,Bachelors,66014.0,No,4.0,3,12,17,6,No
+EMP-1440,23,Male,Human Resources,Recruiter,Masters,26429.0,No,4.0,3,22,0,0,No
+EMP-1441,30,Male,Finance,Financial Analyst,Masters,37059.0,No,3.0,4,9,4,1,No
+EMP-1442,45,Male,Sales,Sales Executive,Masters,76816.0,No,4.0,3,28,21,12,No
+EMP-1443,28,Female,Human Resources,HR Manager,Masters,32708.0,No,3.0,1,20,2,2,No
+EMP-1444,31,Female,Research & Development,Research Manager,Bachelors,44832.0,No,2.0,2,29,7,7,No
+EMP-1445,25,Male,IT,System Admin,High School,29623.0,No,3.0,3,12,1,1,No
+EMP-1446,57,Female,Sales,Sales Executive,Masters,117207.0,Yes,3.0,2,29,34,14,No
+EMP-1447,49,Female,IT,Software Engineer,Bachelors,89871.0,No,4.0,3,13,23,11,No
+EMP-1448,25,Female,IT,Software Engineer,Bachelors,23380.0,No,2.0,3,27,0,0,No
+EMP-1449,29,Female,Finance,Financial Analyst,Bachelors,38474.0,Yes,3.0,3,22,3,1,Yes
+EMP-1450,22,Female,IT,Data Analyst,Masters,26032.0,No,3.0,4,23,0,0,Yes
+EMP-1451,21,Male,Research & Development,Lab Technician,Masters,21930.0,No,4.0,3,17,0,0,No
+EMP-1452,50,Female,Human Resources,HR Executive,Masters,90609.0,No,3.0,3,5,24,13,No
+EMP-1453,31,Female,IT,System Admin,Masters,,No,4.0,3,20,9,4,No
+EMP-1454,48,Male,Research & Development,Research Manager,Bachelors,89161.0,No,4.0,3,13,25,9,No
+EMP-1455,32,Female,Sales,Sales Manager,Bachelors,40502.0,No,2.0,4,29,6,6,No
+EMP-1456,46,Female,Finance,Financial Analyst,High School,80992.0,No,3.0,2,13,20,11,No
+EMP-1457,33,Female,IT,System Admin,Masters,,Yes,4.0,3,10,11,9,No
+EMP-1458,28,Male,human resources,Recruiter,High School,35985.0,No,3.0,4,15,4,4,No
+EMP-1459,48,Female,Sales,Sales Manager,Masters,83081.0,No,4.0,3,15,25,10,No
+EMP-1460,50,Female,Human Resources,HR Manager,Bachelors,80554.0,No,2.0,3,18,24,14,No
+EMP-1461,29,Male,Research & Development,Research Manager,Bachelors,33872.0,No,1.0,3,18,5,5,No
+EMP-1462,51,Male,Human Resources,HR Executive,Masters,100528.0,No,4.0,3,2,28,1,Yes
+EMP-1463,41,Female,Sales,Sales Manager,High School,72873.0,No,4.0,4,23,16,4,Yes
+EMP-1464,54,Male,HUMAN RESOURCES ,Recruiter,Masters,104791.0,No,4.0,2,11,29,13,No
+EMP-1465,51,Male,Finance,Finance Manager,High School,102818.0,No,,2,13,28,6,No
+EMP-1466,45,Male,Sales,Business Development,High School,90270.0,No,4.0,3,11,23,14,No
+EMP-1467,32,Female,Finance,Finance Manager,Bachelors,43858.0,No,4.0,3,4,9,5,No
+EMP-1468,21,Female,Research & Development,Research Scientist,High School,32378.0,Yes,4.0,3,15,0,0,Yes
+EMP-1469,42,Male,IT,System Admin,Masters,75203.0,No,3.0,3,22,20,6,No
+EMP-1470,57,Male,IT,Data Analyst,Bachelors,118697.0,Yes,3.0,3,23,35,2,No
+EMP-1471,21,Male,Research & Development,Research Scientist,High School,32255.0,Yes,4.0,3,25,0,0,No
+EMP-1472,21,Male,IT,System Admin,High School,31121.0,No,3.0,4,11,0,0,Yes
+EMP-1473,41,Female,IT,Software Engineer,Masters,72905.0,No,3.0,3,18,19,9,No
+EMP-1474,35,Male,Research & Development,Lab Technician,Masters,59092.0,No,3.0,3,16,10,8,No
+EMP-1475,37,Female,RESEARCH & DEVELOPMENT ,Research Manager,Bachelors,55986.0,No,3.0,3,10,12,12,No
+EMP-1476,42,Male,Human Resources,HR Manager,Bachelors,79962.0,No,3.0,4,12,19,7,No
+EMP-1477,55,Female,IT ,System Admin,Masters,,No,1.0,4,13,29,4,No
+EMP-1478,36,Female,IT,System Admin,Masters,64020.0,No,4.0,4,9,13,5,No
+EMP-1479,28,Male,IT,System Admin,Bachelors,40236.0,No,3.0,2,27,5,5,No
+EMP-1480,37,Female,Research & Development,Research Manager,Masters,49715.0,No,3.0,4,21,11,11,No
+EMP-1481,37,Female,IT,System Admin,Masters,59372.0,No,1.0,3,13,15,9,No
+EMP-1482,46,Female,Sales,Sales Executive,Masters,87920.0,No,1.0,3,6,21,0,No
+EMP-1483,33,Male,Research & Development,Research Manager,Masters,51740.0,Yes,2.0,3,6,10,9,No
+EMP-1484,37,Female,Sales,Business Development,PhD,59973.0,Yes,4.0,4,11,11,11,No
+EMP-1485,37,Female,Research & Development,Research Scientist,Bachelors,58705.0,No,1.0,4,19,13,0,No
+EMP-1486,34,Male,Research & Development,Research Scientist,PhD,56629.0,Yes,4.0,4,27,11,3,No
+EMP-1487,26,Male,Research & Development,Research Scientist,Bachelors,30767.0,No,2.0,4,11,1,1,No
+EMP-1488,55,Female,IT,Software Engineer,Masters,107011.0,Yes,2.0,3,10,33,10,Yes
+EMP-1489,34,Female,Research & Development,Research Scientist,High School,56906.0,Yes,2.0,3,23,11,6,No
+EMP-1490,28,Male,Research & Development,Research Scientist,Bachelors,38101.0,Yes,1.0,1,15,5,1,No
+EMP-1491,35,Male,Sales,Business Development,Masters,43368.0,Yes,4.0,4,13,9,9,No
+EMP-1492,47,Female,Research & Development,Research Manager,Masters,94352.0,Yes,4.0,3,23,23,1,Yes
+EMP-1493,33,Female,Sales,Sales Manager,High School,45355.0,No,3.0,4,8,9,4,No
+EMP-1494,51,Male,Sales,Business Development,Bachelors,107271.0,No,2.0,3,5,29,3,No
+EMP-1495,55,Male,HUMAN RESOURCES ,Recruiter,High School,109994.0,Yes,2.0,3,2,30,7,Yes
+EMP-1496,26,Female,Human Resources,HR Executive,PhD,39067.0,No,3.0,2,16,4,3,No
+EMP-1497,25,Female,Human Resources,HR Executive,Masters,36787.0,No,4.0,3,13,2,2,No
+EMP-1498,42,Male,Research & Development,Research Manager,High School,80249.0,Yes,2.0,4,19,19,11,No
+EMP-1499,43,Female,Research & Development,Lab Technician,Masters,73296.0,No,4.0,2,9,19,5,No
+EMP-1500,45,Female,IT,Software Engineer,Masters,70055.0,No,3.0,3,15,20,4,No
+EMP-0657,42,Male,RESEARCH & DEVELOPMENT ,Research Manager,Bachelors,72875.0,No,4.0,3,10,19,3,No
+EMP-0932,55,Female,IT,System Admin,Masters,112342.0,No,1.0,4,15,32,4,No
+EMP-0823,50,Female,Research & Development,Research Manager,Masters,102552.0,No,3.0,3,10,28,11,No
+EMP-0670,24,Male,Research & Development,Research Scientist,High School,25096.0,Yes,4.0,4,23,0,0,No
+EMP-1188,31,Male,Sales,Sales Executive,Masters,47626.0,No,3.0,4,29,5,5,No
+EMP-1383,51,Male,Finance,Accountant,High School,94036.0,No,3.0,4,24,28,5,No
+EMP-0345,38,Female,Research & Development,Research Manager,Masters,56052.0,No,4.0,4,8,15,10,Yes
+EMP-0433,39,Male,Human Resources,Recruiter,Masters,65118.0,Yes,4.0,3,9,14,4,No
+EMP-0812,57,Male,IT,Data Analyst,PhD,108230.0,No,4.0,4,2,31,3,Yes
+EMP-0428,31,Female,Finance,Finance Manager,Bachelors,37852.0,No,4.0,3,8,6,4,Yes
+EMP-0740,45,Female,Research & Development,Lab Technician,PhD,66905.0,Yes,3.0,4,24,19,13,No
+EMP-1441,30,Male,Finance,Financial Analyst,Masters,37059.0,No,3.0,4,9,4,1,No
+EMP-0150,41,Male,Sales,Sales Executive,Bachelors,68729.0,Yes,3.0,4,14,19,2,No
+EMP-1276,37,Female,Sales,Sales Executive,High School,56264.0,Yes,3.0,2,23,15,3,No
+EMP-1349,44,Male,Finance,Financial Analyst,Masters,79743.0,No,1.0,3,16,19,0,No
+EMP-0620,46,Female,IT,Data Analyst,Masters,83718.0,Yes,3.0,3,24,23,2,Yes
+EMP-0200,26,Female,IT,System Admin,Masters,38763.0,Yes,3.0,3,7,3,3,No
+EMP-0231,48,Female,IT,System Admin,High School,80377.0,Yes,1.0,3,17,23,14,Yes
+EMP-1167,31,Male,IT,Data Analyst,Masters,37921.0,No,3.0,4,16,5,5,No
+EMP-0218,30,Female,IT,Software Engineer,High School,40646.0,Yes,3.0,3,8,8,8,No
+EMP-0748,56,Male,Research & Development,Research Manager,Masters,97979.0,Yes,2.0,4,20,30,5,No
+EMP-1238,46,Female,Research & Development,Lab Technician,Masters,77288.0,No,3.0,3,9,20,2,No
+EMP-1010,26,Female,Research & Development,Lab Technician,Bachelors,32309.0,No,,3,17,1,1,No
+EMP-0574,57,Male,Human Resources,HR Manager,Bachelors,110473.0,No,2.0,3,26,32,4,No
+EMP-0776,40,Female,Sales,Business Development,Bachelors,73963.0,No,3.0,4,2,16,5,No
+EMP-0667,56,Male,Sales,Sales Manager,Bachelors,95911.0,Yes,4.0,2,29,30,7,Yes
+EMP-0849,49,Female,Research & Development,Lab Technician,Bachelors,80310.0,No,4.0,3,8,24,9,No
+EMP-0690,39,Male,Sales,Sales Executive,Bachelors,76296.0,No,3.0,3,21,17,5,No
+EMP-1356,39,Female,IT,System Admin,Masters,66187.0,Yes,1.0,4,20,16,8,No
+EMP-1178,46,Female,Sales,Sales Executive,Bachelors,86603.0,No,4.0,3,14,22,0,No
